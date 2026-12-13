@@ -6,7 +6,7 @@ I build tools for searching documents and understanding Punjabi text. I also con
 
 ## Open source
 
-One question behind my work on **aeon** is whether you can run an experiment twice with the same settings. In HIVECOTEV2, setting a training time limit could change the parameter dictionaries passed in by the caller. [My fix](https://github.com/aeon-toolkit/aeon/pull/4159) keeps those settings intact.
+What happens when two experiments share the same settings? In **aeon**, giving one classifier a training time limit could silently change the settings for the next run. That’s the kind of bug I like tracking down.
 
 | Project | Merged change |
 | --- | --- |
