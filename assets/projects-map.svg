@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="375" viewBox="0 0 1280 375" role="img" aria-label="Ten open-source projects Rahul contributes to: 3 pull requests merged, 18 in review">
+<style>.sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+g{animation:in .6s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}</style>
+<rect width="1280" height="375" rx="18" fill="#0f141c"/>
+<text class="sans" x="40" y="52" fill="#e6edf3" font-size="24" font-weight="700">Where my fixes land</text>
+<circle cx="890" cy="45" r="6" fill="#3fb950"/><text class="mono" x="904" y="50" fill="#c9d4e0" font-size="15">3 merged</text>
+<circle cx="1010" cy="45" r="6" fill="#f5a524"/><text class="mono" x="1024" y="50" fill="#c9d4e0" font-size="15">18 in review</text>
+<text class="mono" x="1150" y="50" fill="#6b7d93" font-size="15">10 projects</text>
+<g><rect x="40" y="96" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="40" y="96" width="5" height="112" rx="2" fill="#3fb950"/>
+<text class="sans" x="62" y="134" fill="#e6edf3" font-size="20" font-weight="600">QuTiP</text>
+<text class="sans" x="62" y="158" fill="#8b9bb0" font-size="14">Quantum physics</text>
+<circle cx="67" cy="183" r="5" fill="#3fb950"/>
+<text class="mono" x="80" y="188" fill="#3fb950" font-size="13">1 merged</text></g><g><rect x="283" y="96" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="283" y="96" width="5" height="112" rx="2" fill="#3fb950"/>
+<text class="sans" x="305" y="134" fill="#e6edf3" font-size="20" font-weight="600">aeon</text>
+<text class="sans" x="305" y="158" fill="#8b9bb0" font-size="14">Time-series ML</text>
+<circle cx="310" cy="183" r="5" fill="#3fb950"/>
+<text class="mono" x="323" y="188" fill="#3fb950" font-size="13">2 merged · 7 in review</text></g><g><rect x="526" y="96" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="526" y="96" width="5" height="112" rx="2" fill="#f5a524"/>
+<text class="sans" x="548" y="134" fill="#e6edf3" font-size="20" font-weight="600">PyBaMM</text>
+<text class="sans" x="548" y="158" fill="#8b9bb0" font-size="14">Battery simulation</text>
+<circle cx="553" cy="183" r="5" fill="#f5a524"/>
+<text class="mono" x="566" y="188" fill="#f5a524" font-size="13">3 in review</text></g><g><rect x="769" y="96" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="769" y="96" width="5" height="112" rx="2" fill="#f5a524"/>
+<text class="sans" x="791" y="134" fill="#e6edf3" font-size="20" font-weight="600">pvlib</text>
+<text class="sans" x="791" y="158" fill="#8b9bb0" font-size="14">Solar energy</text>
+<circle cx="796" cy="183" r="5" fill="#f5a524"/>
+<text class="mono" x="809" y="188" fill="#f5a524" font-size="13">1 in review</text></g><g><rect x="1012" y="96" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="1012" y="96" width="5" height="112" rx="2" fill="#f5a524"/>
+<text class="sans" x="1034" y="134" fill="#e6edf3" font-size="20" font-weight="600">MNE-Python</text>
+<text class="sans" x="1034" y="158" fill="#8b9bb0" font-size="14">Brain signals</text>
+<circle cx="1039" cy="183" r="5" fill="#f5a524"/>
+<text class="mono" x="1052" y="188" fill="#f5a524" font-size="13">1 in review</text></g><g><rect x="40" y="223" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="40" y="223" width="5" height="112" rx="2" fill="#f5a524"/>
+<text class="sans" x="62" y="261" fill="#e6edf3" font-size="20" font-weight="600">hls4ml</text>
+<text class="sans" x="62" y="285" fill="#8b9bb0" font-size="14">ML on FPGAs</text>
+<circle cx="67" cy="310" r="5" fill="#f5a524"/>
+<text class="mono" x="80" y="315" fill="#f5a524" font-size="13">1 in review</text></g><g><rect x="283" y="223" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="283" y="223" width="5" height="112" rx="2" fill="#f5a524"/>
+<text class="sans" x="305" y="261" fill="#e6edf3" font-size="20" font-weight="600">Awkward Array</text>
+<text class="sans" x="305" y="285" fill="#8b9bb0" font-size="14">Particle-physics data</text>
+<circle cx="310" cy="310" r="5" fill="#f5a524"/>
+<text class="mono" x="323" y="315" fill="#f5a524" font-size="13">1 in review</text></g><g><rect x="526" y="223" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="526" y="223" width="5" height="112" rx="2" fill="#f5a524"/>
+<text class="sans" x="548" y="261" fill="#e6edf3" font-size="20" font-weight="600">mlpack</text>
+<text class="sans" x="548" y="285" fill="#8b9bb0" font-size="14">Machine learning in C++</text>
+<circle cx="553" cy="310" r="5" fill="#f5a524"/>
+<text class="mono" x="566" y="315" fill="#f5a524" font-size="13">1 in review</text></g><g><rect x="769" y="223" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="769" y="223" width="5" height="112" rx="2" fill="#f5a524"/>
+<text class="sans" x="791" y="261" fill="#e6edf3" font-size="17" font-weight="600">Prometheus Operator</text>
+<text class="sans" x="791" y="285" fill="#8b9bb0" font-size="14">Kubernetes monitoring</text>
+<circle cx="796" cy="310" r="5" fill="#f5a524"/>
+<text class="mono" x="809" y="315" fill="#f5a524" font-size="13">2 in review</text></g><g><rect x="1012" y="223" width="228" height="112" rx="12" fill="#141b25" stroke="#243042"/>
+<rect x="1012" y="223" width="5" height="112" rx="2" fill="#f5a524"/>
+<text class="sans" x="1034" y="261" fill="#e6edf3" font-size="17" font-weight="600">Apache Parquet</text>
+<text class="sans" x="1034" y="285" fill="#8b9bb0" font-size="14">Columnar data, Java</text>
+<circle cx="1039" cy="310" r="5" fill="#f5a524"/>
+<text class="mono" x="1052" y="315" fill="#f5a524" font-size="13">1 in review</text></g>
+</svg>
