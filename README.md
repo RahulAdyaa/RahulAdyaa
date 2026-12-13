@@ -36,7 +36,7 @@ Outside open source I build retrieval (RAG) apps that answer from your own docum
 
 ## 📊 Quick numbers
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="25%"><h3>3</h3><sub>PRs merged upstream<br/>(QuTiP, aeon)</sub></td>
 <td align="center" width="25%"><h3>18</h3><sub>PRs in review</sub></td>
