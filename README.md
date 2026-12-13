@@ -23,27 +23,23 @@ Scientific libraries rarely crash loudly. More often a result shifts a little, a
 
 Three merged fixes, written up the way I'd file a bug report. Click a card to open the pull request.
 
-<table>
-<tr>
-<td width="33%"><a href="https://github.com/qutip/qutip/pull/3138"><img src="assets/case-qutip.svg" width="100%" alt="QuTiP #3138: mpi_pmap TypeError when loky is imported; fixed the guard and added two MPI tests" /></a></td>
-<td width="33%"><a href="https://github.com/aeon-toolkit/aeon/pull/4159"><img src="assets/case-aeon-hc2.svg" width="100%" alt="aeon #4159: HIVE-COTE 2 time limit leaked into user parameter dictionaries; copy them first, with a regression test" /></a></td>
-<td width="33%"><a href="https://github.com/aeon-toolkit/aeon/pull/4158"><img src="assets/case-aeon-test.svg" width="100%" alt="aeon #4158: RehabPile metadata test isolated with tmp_path" /></a></td>
-</tr>
-</table>
+<a href="https://github.com/qutip/qutip/pull/3138"><img src="assets/case-qutip.svg" width="100%" alt="QuTiP #3138: mpi_pmap TypeError when loky is imported; fixed the guard and added two MPI tests" /></a>
+<a href="https://github.com/aeon-toolkit/aeon/pull/4159"><img src="assets/case-aeon-hc2.svg" width="100%" alt="aeon #4159: HIVE-COTE 2 time limit leaked into user parameter dictionaries; copy them first, with a regression test" /></a>
+<a href="https://github.com/aeon-toolkit/aeon/pull/4158"><img src="assets/case-aeon-test.svg" width="100%" alt="aeon #4158: RehabPile metadata test isolated with tmp_path" /></a>
 
 ### In review
 
-| | Project | Pull requests |
-|:-:|---|---|
-| <img src="https://github.com/aeon-toolkit.png?size=40" width="22" /> | **aeon** · time-series ML | [#4157](https://github.com/aeon-toolkit/aeon/pull/4157) TDE Nyquist fix for long-standing [aeon#1646](https://github.com/aeon-toolkit/aeon/issues/1646) · [#4160](https://github.com/aeon-toolkit/aeon/pull/4160) SFA gave different words with and without numba · [#4164](https://github.com/aeon-toolkit/aeon/pull/4164) SFAFast overwrote its own settings · [#4165](https://github.com/aeon-toolkit/aeon/pull/4165) empty k-medoids clusters · [#4169](https://github.com/aeon-toolkit/aeon/pull/4169) · [#4170](https://github.com/aeon-toolkit/aeon/pull/4170) · [#4171](https://github.com/aeon-toolkit/aeon/pull/4171) |
-| <img src="https://github.com/pybamm-team.png?size=40" width="22" /> | **PyBaMM** · battery simulation | [#6194](https://github.com/pybamm-team/PyBaMM/pull/6194) end steps on capacity or energy · [#6232](https://github.com/pybamm-team/PyBaMM/pull/6232) accept mAh and mV · [#6247](https://github.com/pybamm-team/PyBaMM/pull/6247) parameter categories |
-| <img src="https://github.com/prometheus-operator.png?size=40" width="22" /> | **Prometheus Operator** · Go | [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) Rocket.Chat actions · [#9089](https://github.com/prometheus-operator/prometheus-operator/pull/9089) receiver labels |
-| <img src="https://github.com/pvlib.png?size=40" width="22" /> | **pvlib** · solar energy | [#2986](https://github.com/pvlib/pvlib-python/pull/2986) new REST2 clear-sky model |
-| <img src="https://github.com/mlpack.png?size=40" width="22" /> | **mlpack** · C++ | [#4292](https://github.com/mlpack/mlpack/pull/4292) CSV loader and blank lines |
-| <img src="https://github.com/scikit-hep.png?size=40" width="22" /> | **Awkward Array** · physics data | [#4652](https://github.com/scikit-hep/awkward/pull/4652) keep NumPy number types |
-| <img src="https://github.com/fastmachinelearning.png?size=40" width="22" /> | **hls4ml** · ML on FPGAs | [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) PyTorch `einsum` output shape |
-| <img src="https://github.com/mne-tools.png?size=40" width="22" /> | **MNE-Python** · brain signals | [#14681](https://github.com/mne-tools/mne-python/pull/14681) docs directive check |
-| <img src="https://github.com/apache.png?size=40" width="22" /> | **Apache Parquet** · Java | [#4031](https://github.com/apache/parquet-java/pull/4031) geospatial statistics tests |
+| Project | Pull requests |
+|---|---|
+| <img src="https://github.com/aeon-toolkit.png?size=40" height="20" align="center" />&nbsp; **aeon** · time-series ML | [#4157](https://github.com/aeon-toolkit/aeon/pull/4157) TDE Nyquist fix for long-standing [aeon#1646](https://github.com/aeon-toolkit/aeon/issues/1646) · [#4160](https://github.com/aeon-toolkit/aeon/pull/4160) SFA gave different words with and without numba · [#4164](https://github.com/aeon-toolkit/aeon/pull/4164) SFAFast overwrote its own settings · [#4165](https://github.com/aeon-toolkit/aeon/pull/4165) empty k-medoids clusters · [#4169](https://github.com/aeon-toolkit/aeon/pull/4169) · [#4170](https://github.com/aeon-toolkit/aeon/pull/4170) · [#4171](https://github.com/aeon-toolkit/aeon/pull/4171) |
+| <img src="https://github.com/pybamm-team.png?size=40" height="20" align="center" />&nbsp; **PyBaMM** · battery simulation | [#6194](https://github.com/pybamm-team/PyBaMM/pull/6194) end steps on capacity or energy · [#6232](https://github.com/pybamm-team/PyBaMM/pull/6232) accept mAh and mV · [#6247](https://github.com/pybamm-team/PyBaMM/pull/6247) parameter categories |
+| <img src="https://github.com/prometheus-operator.png?size=40" height="20" align="center" />&nbsp; **Prometheus Operator** · Go | [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) Rocket.Chat actions · [#9089](https://github.com/prometheus-operator/prometheus-operator/pull/9089) receiver labels |
+| <img src="https://github.com/pvlib.png?size=40" height="20" align="center" />&nbsp; **pvlib** · solar energy | [#2986](https://github.com/pvlib/pvlib-python/pull/2986) new REST2 clear-sky model |
+| <img src="https://github.com/mlpack.png?size=40" height="20" align="center" />&nbsp; **mlpack** · C++ | [#4292](https://github.com/mlpack/mlpack/pull/4292) CSV loader and blank lines |
+| <img src="https://github.com/scikit-hep.png?size=40" height="20" align="center" />&nbsp; **Awkward Array** · physics data | [#4652](https://github.com/scikit-hep/awkward/pull/4652) keep NumPy number types |
+| <img src="https://github.com/fastmachinelearning.png?size=40" height="20" align="center" />&nbsp; **hls4ml** · ML on FPGAs | [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) PyTorch `einsum` output shape |
+| <img src="https://github.com/mne-tools.png?size=40" height="20" align="center" />&nbsp; **MNE-Python** · brain signals | [#14681](https://github.com/mne-tools/mne-python/pull/14681) docs directive check |
+| <img src="https://github.com/apache.png?size=40" height="20" align="center" />&nbsp; **Apache Parquet** · Java | [#4031](https://github.com/apache/parquet-java/pull/4031) geospatial statistics tests |
 
 ## Things I've built
 
