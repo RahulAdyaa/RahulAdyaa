@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Rahul Adya. Open-source contributor. I find the quiet bugs in scientific software and fix them for good." />
+  <img src="assets/hero.svg" width="100%" alt="Rahul Adya. I fix bugs in the scientific Python libraries that researchers rely on." />
 </p>
 
 <p align="center">
