@@ -15,7 +15,9 @@ One of my [fixes in aeon](https://github.com/aeon-toolkit/aeon/pull/4159) starte
 | 14 Dec | Opened | [prometheus-operator #9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102) &nbsp; Support inline TLS ca, cert and key in Alertmanager secret config |
 | 14 Dec | Merged | [prometheus-operator #9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) &nbsp; Don't emit unset Rocket.Chat action flags |
 
-[4 merged](activity/README.md#merged) · [21 open](activity/README.md#open) · 15 upstream projects · [All public activity](activity/README.md)
+[30 pull requests across 15 projects](activity/README.md) · [4 merged](activity/README.md#merged) · [21 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
+
+[December 2026 activity · 104 events](activity/2026-12.md)
 <!-- activity:end -->
 
 ### Projects
