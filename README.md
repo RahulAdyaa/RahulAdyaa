@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="assets/portfolio/hello.svg" width="100%" alt="Hey, I'm Rahul Adya 👋 Scientific Python, machine learning and open source." />
+  <img src="assets/portfolio/hello.svg" width="100%" alt="Hi, I’m Rahul 👋" />
 </p>
+
+<h3 align="center">I build search tools and fix bugs in scientific Python.</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rahul-adya/"><img height="30" src="assets/portfolio/connect.svg" alt="LinkedIn"></a>&nbsp;
@@ -8,44 +10,105 @@
   <a href="activity/README.md"><img height="30" src="assets/portfolio/activity.svg" alt="Activity log"></a>
 </p>
 
-## 👋 A little about me
+<p align="center">
+  <img src="assets/portfolio/intro.svg" width="540" alt="Scientific Python, HomeAtlas and Punjabi NLP" />
+</p>
 
-I’m **Rahul Adya**. I work on scientific Python libraries, build search tools and train models on Punjabi text.
+---
 
-One question I’ve been working on in [QuTiP](https://github.com/qutip/qutip/pull/3170) is how to swap two qubits without copying millions of zeros. On one sparse matrix, my proposed change brought the time down from **771 ms to 4.7 ms**.
+## 👋 About me
+
+I’m **Rahul Adya**, a 2026 graduate of **Thapar Institute of Engineering and Technology**.
+
+I can usually remember what a document says long after I’ve forgotten its filename. That’s why I built [HomeAtlas](https://github.com/RahulAdyaa/HomeAtlas). I also train models to recognise sentiment in Punjabi news.
+
+At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-application). I contribute to [QuTiP](https://github.com/qutip/qutip/pull/3138), [aeon](https://github.com/aeon-toolkit/aeon/pull/4159) and [hls4ml](https://github.com/fastmachinelearning/hls4ml/pull/1663).
+
+## 🔎 A few numbers
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><h3>119 / 121</h3><sub>HomeAtlas queries with a relevant result in the top five</sub></td>
+<td width="34%" align="center" valign="top"><h3>3,899</h3><sub>Punjabi news articles in the sentiment analysis dataset</sub></td>
+<td width="33%" align="center" valign="top"><h3>771 → 4.7 ms</h3><sub>Time to swap two qubits in one QuTiP benchmark</sub></td>
+</tr>
+</table>
+
+## 🏠 Featured project · [HomeAtlas](https://github.com/RahulAdyaa/HomeAtlas)
+
+<a href="https://github.com/RahulAdyaa/HomeAtlas"><img src="assets/portfolio/homeatlas.svg" width="100%" alt="Example search for a warranty card. The saved location is the top drawer of the study desk."></a>
+
+A PDF can tell you when a warranty expires. It can’t tell you which drawer holds the original card. **HomeAtlas** connects the two. Save a document with its location, then search in your own words to open the source or find it on a 3D floor plan.
+
+> Try asking *“Aadhaar kahan hai?”* even if the record is in English.
+
+On [121 synthetic questions](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L20-L24), HomeAtlas found a relevant source in the first five results **98.35%** of the time.
 
 <details>
-<summary>What got faster, and where it got slower</summary>
+<summary><b>See the app, search pipeline and evaluation</b></summary>
 
-The old path expanded the whole matrix in memory. My version moves only the stored entries. The numbers above are the best of five runs on an 8,192-dimensional Heisenberg chain.
+[![HomeAtlas 3D room editor with fictional household records](assets/portfolio/rooms.png)](https://github.com/RahulAdyaa/HomeAtlas)
 
-There’s a cost to sorting the entries. On a fully populated 1,024 × 1,024 matrix stored in the same sparse format, one swap took **41 ms instead of 19 ms**. [Benchmark and code](https://github.com/qutip/qutip/pull/3170)
+- **Search.** BM25 matches keywords, multilingual E5 finds related phrases, and SigLIP2 matches visual details.
+- **Answer.** Qwen3-VL uses the retrieved evidence and links back to the original file. The app can decline to answer when the evidence is too weak.
+- **Language.** On [38 questions with typos or Hinglish](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L26-L33), the mean reciprocal rank at five was **0.966**.
+- **Source checks.** A [separate automated review](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L146-L155) marked **35 of 36** substantive answers faithful to their sources.
 
 </details>
 
-My most practical side project is [**HomeAtlas**](https://github.com/RahulAdyaa/HomeAtlas). It’s the one that can tell you which drawer to open.
+## 🛠 Other projects
 
-## 💡 Patent
+| Project | What it does | Result |
+| --- | --- | --- |
+| [**Punjabi News Sentiment**](https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis) | Detects sentiment in Punjabi headlines. | **75% accuracy** with fine-tuned L3Cube Punjabi-BERT |
+| [**KnowBase**](https://github.com/RahulAdyaa/KnowBase) | Shows sources before streaming an answer. | [**8/8** test queries](https://github.com/RahulAdyaa/KnowBase/blob/main/README.md#L320-L326) found the right document in [**49 ms** median](https://github.com/RahulAdyaa/KnowBase/blob/main/README.md#L375) |
+| [**TaskForge**](https://github.com/RahulAdyaa/taskforge) | Splits a goal into tasks based on team capacity. | **Under 3 s** to draft, **under 100 ms** to sync edits |
+| [**TerraNode**](https://github.com/RahulAdyaa/TerraNode) | Puts weather radar and flights on the same 3D globe. | [**30+** data layers](https://github.com/RahulAdyaa/TerraNode/blob/main/README.md#L13) |
+| [**Retriv**](https://github.com/RahulAdyaa/Retriv) | Searches PDFs by meaning. | [Hybrid ranking](https://github.com/RahulAdyaa/Retriv/blob/main/research-rag/backend/app/services/retriever.py#L75-L99) |
 
-<a href="https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5cIPIndia_Docs%5cPAT%5c2025%5c41_2025%5cOfficial+Journal+%2841-2025%29+10.10.2025%29+1st+part.pdf#page=176"><img src="assets/portfolio/mirror.svg" width="100%" alt="A Multimodal Health Monitoring System via Smart Mirror and Wearable Synchronization. Indian patent application 202511089243 A."></a>
+<details>
+<summary><b>Inside the Punjabi dataset and Retriv</b></summary>
 
-I’m a **co-inventor** of a health monitoring system developed at **Thapar Institute of Engineering and Technology**. A smartwatch sends health and activity readings wirelessly to a smart mirror, where you can see them alongside your reflection.
+[![Punjabi corpus of 2,058 neutral, 1,186 negative and 655 positive articles](assets/portfolio/punjabi.svg)](https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis/blob/main/Labelled%20Dataset.csv)
 
-**Filed** 18 September 2025 · **Published** 10 October 2025 · [Indian Patent Office Journal, 202511089243 A](https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5cIPIndia_Docs%5cPAT%5c2025%5c41_2025%5cOfficial+Journal+%2841-2025%29+10.10.2025%29+1st+part.pdf#page=176)
+In the [labelled dataset](https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis/blob/main/Labelled%20Dataset.csv), neutral stories outnumbered positive ones by three to one. I used class weights during training. Punjabi-BERT outperformed the multilingual baselines.
+
+[![Retriv combines keyword and semantic search, then reranks the matches](assets/portfolio/retriv.svg)](https://github.com/RahulAdyaa/Retriv)
+
+Retriv uses a cross-encoder to score each passage against the question. [Read the retrieval code](https://github.com/RahulAdyaa/Retriv/blob/main/research-rag/backend/app/services/retriever.py#L75-L99)
+
+</details>
+
+## 🧪 How I work
+
+In [QuTiP #3170](https://github.com/qutip/qutip/pull/3170), I wanted to swap two qubits without copying millions of zeros. Here’s how I tested the idea.
+
+<table>
+<tr>
+<td width="33%" valign="top"><b>1. Trace the cost</b><br><sub>The swap expanded a sparse matrix into a full array.</sub></td>
+<td width="34%" valign="top"><b>2. Change one thing</b><br><sub>Move only the stored entries and check the result against NumPy.</sub></td>
+<td width="33%" valign="top"><b>3. Test the trade-off</b><br><sub>Time both sparse and fully populated matrices.</sub></td>
+</tr>
+</table>
+
+<details>
+<summary><b>Where the proposed change helped and where it hurt</b></summary>
+
+On an 8,192-dimensional Heisenberg chain, the swap went from **771 ms to 4.7 ms** (best of five runs). On a fully populated 1,024 × 1,024 matrix in the same sparse format, sorting the entries pushed one swap from **19 ms to 41 ms**. [Benchmark and code](https://github.com/qutip/qutip/pull/3170)
+
+</details>
 
 ## 🌍 Open source
 
 <!-- upstream:start -->
 <a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 30 pull requests, 5 merged, 20 open, 15 projects." /></a>
 
-### Recently merged
-
-| Pull request | What changed |
-| --- | --- |
-| [**hls4ml**&nbsp;#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) | Fix the PyTorch einsum output shape and drop its batch axis |
-| [**Prometheus Operator**&nbsp;#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) | Alertmanager rejected Rocket.Chat alerts because two unsupported flags appeared in the config. I left them out when unset. [Test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) |
-| [**aeon**&nbsp;#4158](https://github.com/aeon-toolkit/aeon/pull/4158) | I gave the RehabPile test its own temporary directory so files from one run can’t affect the next. [Test](https://github.com/aeon-toolkit/aeon/blob/2c5e135ac0be0f8db5dedbfc92c477f77d5950aa/aeon/datasets/tests/test_rehabpile_loader.py#L98-L112) |
-| [**aeon**&nbsp;#4159](https://github.com/aeon-toolkit/aeon/pull/4159) | A time limit could carry over to the next training run. HIVE-COTE now copies the caller’s settings before changing them. [Test](https://github.com/aeon-toolkit/aeon/blob/bde2d3bc189cde284d4c4a1db6595d90a65892ee/aeon/classification/hybrid/tests/test_hc.py#L145) |
+| Project | What I changed | Status |
+| --- | --- | --- |
+| **hls4ml** | Fixed the output shape of PyTorch `einsum` layers. [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) · [test](https://github.com/fastmachinelearning/hls4ml/blob/8fd21151f8a77f590e7ad2c1cb67b67bd09e294a/test/pytest/test_pytorch_api.py#L1095-L1141) | 1&nbsp;merged |
+| **Prometheus Operator** | Kept unsupported flags out of Rocket.Chat alert configs. [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) · [test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) | 1&nbsp;merged<br>3&nbsp;open |
+| **aeon** | Isolated the RehabPile test files. [#4158](https://github.com/aeon-toolkit/aeon/pull/4158) · [test](https://github.com/aeon-toolkit/aeon/blob/2c5e135ac0be0f8db5dedbfc92c477f77d5950aa/aeon/datasets/tests/test_rehabpile_loader.py#L98-L112)<br>Stopped training time limits from leaking into later runs. [#4159](https://github.com/aeon-toolkit/aeon/pull/4159) · [test](https://github.com/aeon-toolkit/aeon/blob/bde2d3bc189cde284d4c4a1db6595d90a65892ee/aeon/classification/hybrid/tests/test_hc.py#L145) | 2&nbsp;merged<br>7&nbsp;open |
+| **QuTiP** | Fixed an MPI startup crash after importing `loky`. [#3138](https://github.com/qutip/qutip/pull/3138) · [test](https://github.com/qutip/qutip/blob/d9f94e80021cd5f2469e2eff6c6de30354c99ada/tests/solver/test_parallel.py#L227-L254) | 1&nbsp;merged<br>1&nbsp;open |
 
 <details>
 <summary><b>20 open pull requests</b> grouped by project</summary>
@@ -68,50 +131,26 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 [All pull requests and outcomes](activity/README.md#pull-requests-to-other-projects)
 <!-- upstream:end -->
 
-## 🏠 [HomeAtlas](https://github.com/RahulAdyaa/HomeAtlas)
+## 💡 Patent application
 
-<a href="https://github.com/RahulAdyaa/HomeAtlas"><img src="assets/portfolio/homeatlas.svg" width="100%" alt="Example search for a warranty card. The saved location is the top drawer of the study desk."></a>
+<a href="https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5cIPIndia_Docs%5cPAT%5c2025%5c41_2025%5cOfficial+Journal+%2841-2025%29+10.10.2025%29+1st+part.pdf#page=176"><img src="assets/portfolio/mirror.svg" width="100%" alt="A Multimodal Health Monitoring System via Smart Mirror and Wearable Synchronization. Indian patent application 202511089243 A."></a>
 
-A PDF can tell you when the warranty expires. Finding the original card is a different problem. I built HomeAtlas so you can save the document and its physical location together, then jump from a search result to the right spot in a 3D model of your home.
+I’m a **co-inventor** of a health monitoring system developed at **Thapar Institute of Engineering and Technology**. A smartwatch sends health and activity readings wirelessly to a smart mirror, where you can see them alongside your reflection.
 
-In a [retrieval test](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L20-L24), **119 of 121 synthetic questions** returned a relevant source in the first five results. On [38 questions with typos or Hinglish](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L26-L33), the right source usually came first (MRR@5 **0.966**), and [**35 of 36** reviewed answers](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L153-L155) stayed faithful to their sources.
-
-<details>
-<summary><b>How the search works</b> · See the app and the retrieval steps</summary>
-
-1. Save a photo, PDF or recording and assign it a place in the house.
-2. Match exact words with BM25, related phrases with multilingual E5 and visual details with SigLIP2.
-3. Combine the rankings and give the most relevant evidence to Qwen3-VL.
-4. Open the cited file or go to the saved location. If the evidence is too weak, the app says so.
-
-[![HomeAtlas 3D room editor with fictional household records](assets/portfolio/rooms.png)](https://github.com/RahulAdyaa/HomeAtlas)
-
-</details>
-
-## 🧩 More projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis"><img src="assets/portfolio/punjabi.svg" width="100%" alt="Punjabi corpus of 3,899 labelled articles. 2,058 neutral, 1,186 negative and 655 positive."></a>
-<h3><a href="https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis">Punjabi News Sentiment</a></h3>
-I trained a classifier on Punjabi headlines. Neutral stories outnumbered positive ones three to one, so I weighted the classes during training. Fine-tuned L3Cube Punjabi-BERT reached **75% accuracy**, ahead of the multilingual baselines.
-<br><br><a href="https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis/blob/main/Labelled%20Dataset.csv">Explore the dataset</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/RahulAdyaa/Retriv"><img src="assets/portfolio/retriv.svg" width="100%" alt="Retriv combines keyword and semantic search, then reranks the matches."></a>
-<h3><a href="https://github.com/RahulAdyaa/Retriv">Retriv</a></h3>
-A PDF search tool for when you remember the idea but forget the wording. A cross-encoder scores each passage against the question.
-<br><br><a href="https://github.com/RahulAdyaa/Retriv/blob/main/research-rag/backend/app/services/retriever.py#L75-L99">See the retrieval code</a>
-</td>
-</tr>
-</table>
-
-- [**KnowBase**](https://github.com/RahulAdyaa/KnowBase) shows the source documents before the first word of the answer appears. With hybrid search and a reranker it found the right document for [**8 of 8** test questions](https://github.com/RahulAdyaa/KnowBase/blob/main/README.md#L320-L326), up from 7 with vector search alone, in a [median **49 ms**](https://github.com/RahulAdyaa/KnowBase/blob/main/README.md#L375).
-- [**TerraNode**](https://github.com/RahulAdyaa/TerraNode) puts live flights and weather radar on the same 3D globe, among [**30+ data layers**](https://github.com/RahulAdyaa/TerraNode/blob/main/README.md#L13).
-- [**TaskForge**](https://github.com/RahulAdyaa/taskforge) helps plan work around priorities, time estimates and the tasks already on each teammate’s plate. It drafts a backlog in **under 3 seconds** and syncs board edits to everyone in **under 100 ms**.
+**Filed** 18 September 2025 · **Published** 10 October 2025 · [Indian Patent Office Journal, 202511089243 A](https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5cIPIndia_Docs%5cPAT%5c2025%5c41_2025%5cOfficial+Journal+%2841-2025%29+10.10.2025%29+1st+part.pdf#page=176)
 
 ## Tech stack
+
+<p>
+  <img src="assets/portfolio/python.svg" width="152" alt="Python">
+  <img src="assets/portfolio/pytorch.svg" width="152" alt="PyTorch">
+  <img src="assets/portfolio/fastapi.svg" width="152" alt="FastAPI">
+  <img src="assets/portfolio/postgresql.svg" width="152" alt="PostgreSQL">
+  <img src="assets/portfolio/react.svg" width="152" alt="React">
+</p>
+
+<details>
+<summary><b>All 30 skills by area</b></summary>
 
 ### AI & Machine Learning
 
@@ -158,6 +197,8 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
   <img src="assets/portfolio/chroma.svg" width="152" alt="ChromaDB">
 </p>
 
+</details>
+
 ## 📈 GitHub activity
 
 [![Daily public GitHub events over the two weeks ending on my latest active day](activity/fortnight.svg)](activity/README.md)
@@ -176,8 +217,11 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
 
 ---
 
+<h3 align="center">Working on search, Punjabi NLP or scientific Python?</h3>
+<p align="center">I’d love to hear what you’re building.</p>
+
 <p align="center">
-  Working on Punjabi NLP, search or scientific Python? <a href="https://www.linkedin.com/in/rahul-adya/"><b>Let’s talk.</b></a>
+  <a href="https://www.linkedin.com/in/rahul-adya/"><img height="30" src="assets/portfolio/connect.svg" alt="Connect with Rahul Adya on LinkedIn"></a>
 </p>
 
 <img src="assets/portfolio/goodbye.svg" width="100%" alt="">

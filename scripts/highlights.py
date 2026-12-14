@@ -4,20 +4,24 @@ from collections import defaultdict
 
 # Notes on individual fixes. Counts, statuses and ordering always come from GitHub.
 NOTES = {
+    "fastmachinelearning/hls4ml/pull/1663": (
+        "Fixed the output shape of PyTorch `einsum` layers.",
+        "8fd21151f8a77f590e7ad2c1cb67b67bd09e294a/test/pytest/test_pytorch_api.py#L1095-L1141",
+    ),
     "prometheus-operator/prometheus-operator/pull/9081": (
-        "Alertmanager rejected Rocket.Chat alerts because two unsupported flags appeared in the config. I left them out when unset.",
+        "Kept unsupported flags out of Rocket.Chat alert configs.",
         "a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618",
     ),
     "aeon-toolkit/aeon/pull/4159": (
-        "A time limit could carry over to the next training run. HIVE-COTE now copies the caller’s settings before changing them.",
+        "Stopped training time limits from leaking into later runs.",
         "bde2d3bc189cde284d4c4a1db6595d90a65892ee/aeon/classification/hybrid/tests/test_hc.py#L145",
     ),
     "aeon-toolkit/aeon/pull/4158": (
-        "I gave the RehabPile test its own temporary directory so files from one run can’t affect the next.",
+        "Isolated the RehabPile test files.",
         "2c5e135ac0be0f8db5dedbfc92c477f77d5950aa/aeon/datasets/tests/test_rehabpile_loader.py#L98-L112",
     ),
     "qutip/qutip/pull/3138": (
-        "Importing `loky` could crash a parallel job before it started. I fixed the resource tracker check and added two MPI tests.",
+        "Fixed an MPI startup crash after importing `loky`.",
         "d9f94e80021cd5f2469e2eff6c6de30354c99ada/tests/solver/test_parallel.py#L227-L254",
     ),
 }
@@ -25,10 +29,10 @@ NOTES = {
 
 def numbers(rows):
     metrics = [
-        (len(rows), "Pull requests", "#8fb6ff"),
-        (sum(r["state"] == "Merged" for r in rows), "Merged", "#c7a1ff"),
-        (sum(r["state"] in {"Open", "Draft"} for r in rows), "Open", "#67e1c3"),
-        (len({r["repo"] for r in rows}), "Projects", "#ffca85"),
+        (len(rows), "Pull requests", "#a4d8f7"),
+        (sum(r["state"] == "Merged" for r in rows), "Merged", "#a4d8f7"),
+        (sum(r["state"] in {"Open", "Draft"} for r in rows), "Open", "#a4d8f7"),
+        (len({r["repo"] for r in rows}), "Projects", "#a4d8f7"),
     ]
     alt = ", ".join(
         f"{n} {label.lower().removesuffix('s') if n == 1 else label.lower()}" for n, label, _ in metrics
@@ -37,8 +41,8 @@ def numbers(rows):
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 138" width="960" height="138" '
         'font-family="Arial, sans-serif" fill="white" role="img" text-anchor="middle">',
         f"<title>Upstream contributions. {alt}</title>",
-        '<rect width="960" height="138" rx="18" fill="#0d1835"/>',
-        '<path stroke="#2c3c5d" stroke-width="1.5" d="M240 31V107 M480 31V107 M720 31V107"/>',
+        '<rect width="960" height="138" rx="18" fill="#102740"/>',
+        '<path stroke="#314963" stroke-width="1.5" d="M240 31V107 M480 31V107 M720 31V107"/>',
     ]
     for i, (n, label, color) in enumerate(metrics):
         x = 120 + i * 240
@@ -65,19 +69,28 @@ def render(rows):
         "",
     ]
     if merged:
-        lines.extend(["### Recently merged", "", "| Pull request | What changed |", "| --- | --- |"])
-        for row in merged[:4]:
-            repo = row["repo"]
+        by_project = defaultdict(list)
+        for row in merged:
+            by_project[row["repo"]].append(row)
+        lines.extend(["| Project | What I changed | Status |", "| --- | --- | --- |"])
+        for repo, changes in list(by_project.items())[:4]:
             name = {
                 "qutip/qutip": "QuTiP",
                 "prometheus-operator/prometheus-operator": "Prometheus Operator",
             }.get(repo, repo.split("/")[1])
-            link = f"[**{name}**&nbsp;#{row['number']}]({row['url']})"
-            note = NOTES.get(row["url"].removeprefix("https://github.com/"))
-            text = row["title"]
-            if note:
-                text = f"{note[0]} [Test](https://github.com/{repo}/blob/{note[1]})"
-            lines.append(f"| {link} | {text} |")
+            descriptions = []
+            for row in changes[:4]:
+                link = f"[#{row['number']}]({row['url']})"
+                note = NOTES.get(row["url"].removeprefix("https://github.com/"))
+                text = row["title"]
+                if note:
+                    text = note[0]
+                    link += f" · [test](https://github.com/{repo}/blob/{note[1]})"
+                descriptions.append(f"{text} {link}")
+            status = f"{len(changes)}&nbsp;merged"
+            if repo in links:
+                status += f"<br>{len(links[repo])}&nbsp;open"
+            lines.append(f"| **{name}** | {'<br>'.join(descriptions)} | {status} |")
         lines.append("")
     if links:
         total = sum(len(group) for group in links.values())

@@ -24,9 +24,20 @@ class HighlightTests(TestCase):
         after, second_svg = render([row(1), row(2), row(3, "Draft"), row(4, "Closed")])
         self.assertIn("Change 2", after)
         self.assertIn("1 open pull request", after)
-        self.assertNotIn("[#2]", after)
+        merged, _, open_list = after.partition("<details>")
+        self.assertIn("[#2]", merged)
+        self.assertNotIn("[#2]", open_list)
+        self.assertIn("[#3]", open_list)
         self.assertIn("2 merged", second_svg)
         ElementTree.fromstring(second_svg)
+
+    def test_groups_decisions_by_repository(self):
+        text, _ = render([row(1), row(2), row(3, "Open"), row(4, "Closed")])
+        self.assertEqual(text.count("| **sample** |"), 1)
+        self.assertIn("2&nbsp;merged<br>1&nbsp;open", text)
+        self.assertIn("Change 1", text)
+        self.assertIn("Change 2", text)
+        self.assertNotIn("Change 4", text)
 
     def test_latest_merges_use_title_without_editorial_note(self):
         text, svg = render([row(n) for n in range(1, 7)])

@@ -3,22 +3,6 @@
 from datetime import date, timedelta
 
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
-COLORS = (
-    "#4ae0d5",
-    "#49d7e0",
-    "#47cce7",
-    "#45c3ed",
-    "#47b9f7",
-    "#4aaeff",
-    "#55a3ff",
-    "#629aff",
-    "#7093ff",
-    "#808aff",
-    "#9083ff",
-    "#a282ff",
-    "#b08aff",
-    "#c199ff",
-)
 
 
 def _label(day: date) -> str:
@@ -31,7 +15,7 @@ def render(days: dict[date, int]) -> str:
     panel = (
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" '
         'role="img" aria-labelledby="title" font-family="Arial, sans-serif" fill="#fff">\n'
-        '<rect width="1000" height="220" rx="19" fill="#0d1835"/>'
+        '<rect width="1000" height="220" rx="19" fill="#102740"/>'
     )
     if last is None:
         return (
@@ -62,7 +46,7 @@ def render(days: dict[date, int]) -> str:
         if n:
             parts.append(
                 f'<rect x="{x - 21}" y="{y}" width="42" height="{height}" '
-                f'rx="{min(6, height / 2):g}" fill="{COLORS[i]}"/>'
+                f'rx="{min(6, height / 2):g}" fill="#8ec9ef"/>'
             )
             size = 22 if n < 1000 else 16
             parts.append(f'<text x="{x}" y="{y - 8}" font-size="{size}" font-weight="bold">{n}</text>')
