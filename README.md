@@ -75,7 +75,7 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 
 A PDF can tell you when the warranty expires. Finding the original card is a different problem. I built HomeAtlas so you can save the document and its physical location together, then jump from a search result to the right spot in a 3D model of your home.
 
-In a [retrieval test](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L20-L24), **119 of 121 synthetic questions** returned a relevant source in the first five results.
+In a [retrieval test](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L20-L24), **119 of 121 synthetic questions** returned a relevant source in the first five results. On [38 questions with typos or Hinglish](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L26-L33), the right source usually came first (MRR@5 **0.966**), and [**35 of 36** reviewed answers](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluation/RAG_EVALUATION_REPORT.md#L153-L155) stayed faithful to their sources.
 
 <details>
 <summary><b>How the search works</b> · See the app and the retrieval steps</summary>
@@ -108,8 +108,8 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
 </tr>
 </table>
 
-- [**KnowBase**](https://github.com/RahulAdyaa/KnowBase) shows the source documents before the first word of the answer appears.
-- [**TerraNode**](https://github.com/RahulAdyaa/TerraNode) puts live flights and weather radar on the same 3D globe.
+- [**KnowBase**](https://github.com/RahulAdyaa/KnowBase) shows the source documents before the first word of the answer appears. With hybrid search and a reranker it found the right document for [**8 of 8** test questions](https://github.com/RahulAdyaa/KnowBase/blob/main/README.md#L320-L326), up from 7 with vector search alone, in a [median **49 ms**](https://github.com/RahulAdyaa/KnowBase/blob/main/README.md#L375).
+- [**TerraNode**](https://github.com/RahulAdyaa/TerraNode) puts live flights and weather radar on the same 3D globe, among [**30+ data layers**](https://github.com/RahulAdyaa/TerraNode/blob/main/README.md#L13).
 - [**TaskForge**](https://github.com/RahulAdyaa/taskforge) helps plan work around priorities, time estimates and the tasks already on each teammate’s plate.
 
 ## Tech stack
