@@ -96,7 +96,7 @@ In a [retrieval test](https://github.com/RahulAdyaa/HomeAtlas/blob/main/evaluati
 <td width="50%" valign="top">
 <a href="https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis"><img src="assets/portfolio/punjabi.svg" width="100%" alt="Punjabi corpus of 3,899 labelled articles. 2,058 neutral, 1,186 negative and 655 positive."></a>
 <h3><a href="https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis">Punjabi News Sentiment</a></h3>
-I trained a classifier on Punjabi headlines. Neutral stories outnumbered positive ones three to one, so I weighted the classes during training.
+I trained a classifier on Punjabi headlines. Neutral stories outnumbered positive ones three to one, so I weighted the classes during training. Fine-tuned L3Cube Punjabi-BERT reached **75% accuracy**, ahead of the multilingual baselines.
 <br><br><a href="https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis/blob/main/Labelled%20Dataset.csv">Explore the dataset</a>
 </td>
 <td width="50%" valign="top">
@@ -110,7 +110,7 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
 
 - [**KnowBase**](https://github.com/RahulAdyaa/KnowBase) shows the source documents before the first word of the answer appears. With hybrid search and a reranker it found the right document for [**8 of 8** test questions](https://github.com/RahulAdyaa/KnowBase/blob/main/README.md#L320-L326), up from 7 with vector search alone, in a [median **49 ms**](https://github.com/RahulAdyaa/KnowBase/blob/main/README.md#L375).
 - [**TerraNode**](https://github.com/RahulAdyaa/TerraNode) puts live flights and weather radar on the same 3D globe, among [**30+ data layers**](https://github.com/RahulAdyaa/TerraNode/blob/main/README.md#L13).
-- [**TaskForge**](https://github.com/RahulAdyaa/taskforge) helps plan work around priorities, time estimates and the tasks already on each teammate’s plate.
+- [**TaskForge**](https://github.com/RahulAdyaa/taskforge) helps plan work around priorities, time estimates and the tasks already on each teammate’s plate. It drafts a backlog in **under 3 seconds** and syncs board edits to everyone in **under 100 ms**.
 
 ## Tech stack
 
