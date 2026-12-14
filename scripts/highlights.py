@@ -1,6 +1,6 @@
 """Generate the profile's upstream PR highlights from the same snapshot as the log."""
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 # Notes on individual fixes. Counts, statuses and ordering always come from GitHub.
 NOTES = {
@@ -58,21 +58,16 @@ def numbers(rows):
 def render(rows):
     alt, graphic = numbers(rows)
     merged = sorted((r for r in rows if r["state"] == "Merged"), key=lambda r: r["date"], reverse=True)
-    links = defaultdict(list)
-    for row in sorted(rows, key=lambda r: r["number"], reverse=True):
-        if row["state"] in {"Open", "Draft"}:
-            draft = " (draft)" if row["state"] == "Draft" else ""
-            links[row["repo"]].append(f"[#{row['number']}]({row['url']}){draft}")
+    open_counts = Counter(row["repo"] for row in rows if row["state"] in {"Open", "Draft"})
     lines = [
         '<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" '
         f'alt="My pull requests to other projects. {alt}." /></a>',
-        "",
     ]
     if merged:
         by_project = defaultdict(list)
         for row in merged:
             by_project[row["repo"]].append(row)
-        lines.extend(["| Project | What I changed | Status |", "| --- | --- | --- |"])
+        lines.extend(["", "| Project | What I changed | Status |", "| --- | --- | --- |"])
         for repo, changes in list(by_project.items())[:4]:
             name = {
                 "qutip/qutip": "QuTiP",
@@ -88,24 +83,7 @@ def render(rows):
                     link += f" · [test](https://github.com/{repo}/blob/{note[1]})"
                 descriptions.append(f"{text} {link}")
             status = f"{len(changes)}&nbsp;merged"
-            if repo in links:
-                status += f"<br>{len(links[repo])}&nbsp;open"
+            if open_counts[repo]:
+                status += f"<br>{open_counts[repo]}&nbsp;open"
             lines.append(f"| **{name}** | {'<br>'.join(descriptions)} | {status} |")
-        lines.append("")
-    if links:
-        total = sum(len(group) for group in links.values())
-        label = "pull request" if total == 1 else "pull requests"
-        lines.extend(
-            [
-                "<details>",
-                f"<summary><b>{total} open {label}</b> grouped by project</summary>",
-                "",
-                "| Project | Pull requests |",
-                "| --- | --- |",
-            ]
-        )
-        for repo in sorted(links, key=lambda k: (-len(links[k]), k.lower())):
-            lines.append(f"| [{repo}](https://github.com/{repo}) | {' · '.join(links[repo])} |")
-        lines.extend(["", "</details>", ""])
-    lines.append("[All pull requests and outcomes](activity/README.md#pull-requests-to-other-projects)")
     return "\n".join(lines), graphic

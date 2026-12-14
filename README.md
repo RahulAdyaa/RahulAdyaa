@@ -109,26 +109,6 @@ On an 8,192-dimensional Heisenberg chain, the swap went from **771 ms to 4.7 ms*
 | **Prometheus Operator** | Kept unsupported flags out of Rocket.Chat alert configs. [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) · [test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) | 1&nbsp;merged<br>3&nbsp;open |
 | **aeon** | Isolated the RehabPile test files. [#4158](https://github.com/aeon-toolkit/aeon/pull/4158) · [test](https://github.com/aeon-toolkit/aeon/blob/2c5e135ac0be0f8db5dedbfc92c477f77d5950aa/aeon/datasets/tests/test_rehabpile_loader.py#L98-L112)<br>Stopped training time limits from leaking into later runs. [#4159](https://github.com/aeon-toolkit/aeon/pull/4159) · [test](https://github.com/aeon-toolkit/aeon/blob/bde2d3bc189cde284d4c4a1db6595d90a65892ee/aeon/classification/hybrid/tests/test_hc.py#L145) | 2&nbsp;merged<br>7&nbsp;open |
 | **QuTiP** | Fixed an MPI startup crash after importing `loky`. [#3138](https://github.com/qutip/qutip/pull/3138) · [test](https://github.com/qutip/qutip/blob/d9f94e80021cd5f2469e2eff6c6de30354c99ada/tests/solver/test_parallel.py#L227-L254) | 1&nbsp;merged<br>1&nbsp;open |
-
-<details>
-<summary><b>20 open pull requests</b> grouped by project</summary>
-
-| Project | Pull requests |
-| --- | --- |
-| [aeon-toolkit/aeon](https://github.com/aeon-toolkit/aeon) | [#4171](https://github.com/aeon-toolkit/aeon/pull/4171) · [#4170](https://github.com/aeon-toolkit/aeon/pull/4170) · [#4169](https://github.com/aeon-toolkit/aeon/pull/4169) · [#4165](https://github.com/aeon-toolkit/aeon/pull/4165) · [#4164](https://github.com/aeon-toolkit/aeon/pull/4164) · [#4160](https://github.com/aeon-toolkit/aeon/pull/4160) · [#4157](https://github.com/aeon-toolkit/aeon/pull/4157) |
-| [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | [#9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102) · [#9092](https://github.com/prometheus-operator/prometheus-operator/pull/9092) · [#9089](https://github.com/prometheus-operator/prometheus-operator/pull/9089) |
-| [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) | [#6247](https://github.com/pybamm-team/PyBaMM/pull/6247) · [#6232](https://github.com/pybamm-team/PyBaMM/pull/6232) · [#6194](https://github.com/pybamm-team/PyBaMM/pull/6194) |
-| [apache/parquet-java](https://github.com/apache/parquet-java) | [#4031](https://github.com/apache/parquet-java/pull/4031) |
-| [kubeflow/spark-operator](https://github.com/kubeflow/spark-operator) | [#3383](https://github.com/kubeflow/spark-operator/pull/3383) |
-| [mlpack/mlpack](https://github.com/mlpack/mlpack) | [#4292](https://github.com/mlpack/mlpack/pull/4292) |
-| [mne-tools/mne-python](https://github.com/mne-tools/mne-python) | [#14681](https://github.com/mne-tools/mne-python/pull/14681) |
-| [qutip/qutip](https://github.com/qutip/qutip) | [#3170](https://github.com/qutip/qutip/pull/3170) |
-| [scikit-hep/awkward](https://github.com/scikit-hep/awkward) | [#4652](https://github.com/scikit-hep/awkward/pull/4652) |
-| [scikit-learn-contrib/MAPIE](https://github.com/scikit-learn-contrib/MAPIE) | [#1070](https://github.com/scikit-learn-contrib/MAPIE/pull/1070) |
-
-</details>
-
-[All pull requests and outcomes](activity/README.md#pull-requests-to-other-projects)
 <!-- upstream:end -->
 
 ## 💡 Patent application

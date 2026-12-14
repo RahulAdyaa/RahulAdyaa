@@ -16,20 +16,25 @@ def row(n, state="Merged"):
 
 
 class HighlightTests(TestCase):
-    def test_merged_and_open_lists_move_together(self):
+    def test_only_merged_changes_are_listed_while_counts_stay_current(self):
         before, first_svg = render([row(1), row(2, "Open"), row(3, "Draft"), row(4, "Closed")])
-        self.assertIn("2 open pull requests", before)
+        self.assertNotIn("[#2]", before)
+        self.assertNotIn("[#3]", before)
         self.assertIn("4 pull requests, 1 merged, 2 open, 1 project", first_svg)
         self.assertNotIn("Change 4", before)
         after, second_svg = render([row(1), row(2), row(3, "Draft"), row(4, "Closed")])
         self.assertIn("Change 2", after)
-        self.assertIn("1 open pull request", after)
-        merged, _, open_list = after.partition("<details>")
-        self.assertIn("[#2]", merged)
-        self.assertNotIn("[#2]", open_list)
-        self.assertIn("[#3]", open_list)
-        self.assertIn("2 merged", second_svg)
+        self.assertIn("[#2]", after)
+        self.assertNotIn("[#3]", after)
+        self.assertIn("2 merged, 1 open", second_svg)
         ElementTree.fromstring(second_svg)
+
+    def test_no_open_request_dropdown_or_outcomes_link(self):
+        for rows in ([], [row(1, "Open")], [row(1), row(2, "Open"), row(3, "Draft")]):
+            text, _ = render(rows)
+            self.assertNotIn("<details>", text)
+            self.assertNotIn("All pull requests and outcomes", text)
+            self.assertIn("activity/upstream.svg", text)
 
     def test_groups_decisions_by_repository(self):
         text, _ = render([row(1), row(2), row(3, "Open"), row(4, "Closed")])
