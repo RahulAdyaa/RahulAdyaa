@@ -203,7 +203,14 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 <summary><b>Languages in my projects</b></summary>
 
 <!-- languages:start -->
-[Browse my public projects](https://github.com/RahulAdyaa?tab=repositories)
+| Project | Top languages by file size |
+| --- | --- |
+| [HomeAtlas](https://github.com/RahulAdyaa/HomeAtlas) | Python&nbsp;54% · TypeScript&nbsp;33% · JavaScript&nbsp;10% |
+| [Punjabi News Sentiment](https://github.com/RahulAdyaa/Punjabi-News-Sentiment-Analysis) | Jupyter Notebook&nbsp;98% · Python&nbsp;2% |
+| [KnowBase](https://github.com/RahulAdyaa/KnowBase) | Python&nbsp;86% · TypeScript&nbsp;12% · CSS&nbsp;1% |
+| [TaskForge](https://github.com/RahulAdyaa/taskforge) | JavaScript&nbsp;99% · CSS&nbsp;1% |
+| [TerraNode](https://github.com/RahulAdyaa/TerraNode) | TypeScript&nbsp;99% |
+| [Retriv](https://github.com/RahulAdyaa/Retriv) | Python&nbsp;50% · JavaScript&nbsp;28% · TypeScript&nbsp;11% |
 <!-- languages:end -->
 
 </details>
@@ -211,7 +218,7 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[View my GitHub contribution calendar](https://github.com/RahulAdyaa?tab=overview)
+[![14 Dec 2025 – 14 Dec 2026. Contributions 402, Active days 62, Current streak 8 days, Longest streak 8 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
