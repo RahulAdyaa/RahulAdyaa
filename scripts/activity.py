@@ -223,7 +223,8 @@ def external(prs):
 
 
 def summary(entries, prs):
-    counts = Counter(pr_state(pr) for pr in external(prs))
+    upstream = external(prs)
+    counts = Counter(pr_state(pr) for pr in upstream)
     selected = {}
     for entry in entries:
         target = entry.url.partition("#")[0]
@@ -250,12 +251,19 @@ def summary(entries, prs):
             title = f" &nbsp; {e.title[0].upper() + e.title[1:]}" if e.title else ""
             lines.append(f"| {date} | {e.action} | {e.link(short=True)}{title} |")
         lines.append("")
+    projects = len({pr["repository_url"] for pr in upstream})
     lines.append(
+        f"[{len(upstream)} pull requests across {projects} projects](activity/README.md) · "
         f"[{counts['Merged']} merged](activity/README.md#merged) · "
-        f"[{counts['Open'] + counts['Draft']} open](activity/README.md#open) "
-        f"· {len({pr['repository_url'] for pr in external(prs)})} upstream projects · "
-        "[All public activity](activity/README.md)"
+        f"[{counts['Open'] + counts['Draft']} open](activity/README.md#open) · "
+        f"[{counts['Closed']} closed](activity/README.md#closed-without-merging)"
     )
+    if entries:
+        latest = when(max(e.at for e in entries))
+        month = latest.strftime("%Y-%m")
+        total = sum(when(e.at).strftime("%Y-%m") == month for e in entries)
+        noun = "event" if total == 1 else "events"
+        lines.extend(["", f"[{latest:%B %Y} activity · {total} {noun}](activity/{month}.md)"])
     return "\n".join(lines)
 
 
@@ -321,11 +329,11 @@ def index(months, prs):
             for pr in external(prs)
             if pr_state(pr) == state or (state == "Open" and pr_state(pr) == "Draft")
         ]
-        if not group:
-            lines += ["", f"### {state}", "", "None yet."]
-            continue
         label = "Closed without merging" if state == "Closed" else state
         lines += ["", f"### {label}", ""]
+        if not group:
+            lines.append("None yet.")
+            continue
         for pr in sorted(group, key=lambda p: p["closed_at"] or p["created_at"], reverse=True):
             url = pr["html_url"]
             repo = url.removeprefix("https://github.com/").split("/pull/")[0]

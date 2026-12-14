@@ -37,6 +37,16 @@ def pr(number=7, state="open", user="org"):
 
 
 class ActivityTests(unittest.TestCase):
+    def test_small_actions_update_month_link_without_displacing_code(self):
+        push = event("PushEvent", head="f" * 40)
+        star = event("WatchEvent") | {"id": "101"}
+        records = a.timeline([push, star, star], {})
+        block = a.summary(records, {})
+        self.assertIn("December 2026 activity · 2 events](activity/2026-12.md)", block)
+        self.assertIn("Pushed to", block)
+        self.assertNotIn("Starred", block)
+        self.assertIn("Starred", a.month_log("2026-12", records))
+
     def test_privacy(self):
         for override in (
             {"public": False},
