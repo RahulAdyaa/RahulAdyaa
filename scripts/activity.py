@@ -11,6 +11,9 @@ import re
 import subprocess
 from urllib.parse import urlencode
 
+import highlights
+import spark
+
 USER = "RahulAdyaa"
 PROFILE = f"{USER}/{USER}".lower()
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -245,11 +248,10 @@ def summary(entries, prs):
 
     lines = []
     if selected:
-        lines += ["| Date | Activity | Project |", "| --- | --- | --- |"]
         for e in selected.values():
             date = when(e.at).strftime("%d %b").lstrip("0")
-            title = f" &nbsp; {e.title[0].upper() + e.title[1:]}" if e.title else ""
-            lines.append(f"| {date} | {e.action} | {e.link(short=True)}{title} |")
+            title = f" — {e.title[0].upper() + e.title[1:]}" if e.title else ""
+            lines.append(f"- <sub>{date}</sub> &nbsp; {e.action} {e.link(short=True)}{title}")
         lines.append("")
     projects = len({pr["repository_url"] for pr in upstream})
     lines.append(
@@ -267,10 +269,10 @@ def summary(entries, prs):
     return "\n".join(lines)
 
 
-def profile(source, block):
-    if source.count(START) != 1 or source.count(END) != 1 or source.index(START) > source.index(END):
+def profile(source, block, start=START, end=END):
+    if source.count(start) != 1 or source.count(end) != 1 or source.index(start) > source.index(end):
         raise ValueError("Missing, duplicate or misplaced README markers")
-    return source.partition(START)[0] + START + "\n" + block + "\n" + END + source.partition(END)[2]
+    return source.partition(start)[0] + start + "\n" + block + "\n" + end + source.partition(end)[2]
 
 
 def archived(path):
@@ -348,7 +350,25 @@ def update(root, events, prs):
     records.update({e.key: e for e in timeline(events, prs)})
     ordered = sorted(records.values(), key=lambda e: (e.at, e.key), reverse=True)
     readme = root / "README.md"
-    output = {readme: profile(readme.read_text(), summary(ordered, prs))}
+    rows = [
+        {
+            "repo": pr["html_url"].removeprefix("https://github.com/").split("/pull/")[0],
+            "url": pr["html_url"],
+            "state": pr_state(pr),
+            "date": pr["closed_at"] or pr["created_at"],
+            "number": pr["number"],
+            "title": clean(pr["title"]),
+        }
+        for pr in external(prs)
+    ]
+    spotlight, numbers = highlights.render(rows)
+    source = profile(readme.read_text(), summary(ordered, prs))
+    source = profile(source, spotlight, "<!-- upstream:start -->", "<!-- upstream:end -->")
+    output = {
+        readme: source,
+        directory / "upstream.svg": numbers,
+        directory / "fortnight.svg": spark.render(Counter(when(e.at).date() for e in ordered)),
+    }
     monthly = defaultdict(list)
     for entry in ordered:
         monthly[when(entry.at).strftime("%Y-%m")].append(entry)
