@@ -4,6 +4,8 @@
 
 [December 2026](2026-12.md) · [November 2026](2026-11.md) · [July 2025](2025-07.md) · [June 2024](2024-06.md)
 
+![Daily public events over the two weeks ending on my last active day](fortnight.svg)
+
 These logs collect [public GitHub events](https://docs.github.com/en/rest/activity/events) as they appear. GitHub can delay events or omit them. The feed covers up to 300 events from the past 30 days. I also check the current state of my public pull requests.
 
 ## Pull requests to other projects

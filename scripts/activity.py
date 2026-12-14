@@ -318,6 +318,8 @@ def index(months, prs):
             f"[{datetime.strptime(m, '%Y-%m'):%B %Y}]({m}.md)" for m in sorted(months, reverse=True)
         ),
         "",
+        "![Daily public events over the two weeks ending on my last active day](fortnight.svg)",
+        "",
         "These logs collect [public GitHub events](https://docs.github.com/en/rest/activity/events) "
         "as they appear. GitHub can delay events or omit them. The feed covers up to 300 events "
         "from the past 30 days. I also check the current state of my public pull requests.",

@@ -199,9 +199,23 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 
 </details>
 
+<details>
+<summary><b>Languages in my projects</b></summary>
+
+<!-- languages:start -->
+[Browse my public projects](https://github.com/RahulAdyaa?tab=repositories)
+<!-- languages:end -->
+
+</details>
+
 ## 📈 GitHub activity
 
-[![Daily public GitHub events over the two weeks ending on my latest active day](activity/fortnight.svg)](activity/README.md)
+<!-- calendar:start -->
+[View my GitHub contribution calendar](https://github.com/RahulAdyaa?tab=overview)
+<!-- calendar:end -->
+
+<details>
+<summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
 - <sub>15 Dec</sub> &nbsp; Merged [hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663)
@@ -214,6 +228,8 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 
 [December 2026 activity · 109 events](activity/2026-12.md)
 <!-- activity:end -->
+
+</details>
 
 ---
 
