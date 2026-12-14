@@ -250,8 +250,7 @@ def summary(entries, prs):
     if selected:
         for e in selected.values():
             date = when(e.at).strftime("%d %b").lstrip("0")
-            title = f" — {e.title[0].upper() + e.title[1:]}" if e.title else ""
-            lines.append(f"- <sub>{date}</sub> &nbsp; {e.action} {e.link(short=True)}{title}")
+            lines.append(f"- <sub>{date}</sub> &nbsp; {e.action} {e.link(short=True)}")
         lines.append("")
     projects = len({pr["repository_url"] for pr in upstream})
     lines.append(

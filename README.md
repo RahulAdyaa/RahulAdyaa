@@ -163,11 +163,11 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
 [![Daily public GitHub events over the two weeks ending on my latest active day](activity/fortnight.svg)](activity/README.md)
 
 <!-- activity:start -->
-- <sub>15 Dec</sub> &nbsp; Merged [hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) — Fix the PyTorch einsum output shape and drop its batch axis
-- <sub>14 Dec</sub> &nbsp; Opened [MAPIE #1070](https://github.com/scikit-learn-contrib/MAPIE/pull/1070) — Accept the maximum feasible split conformal confidence level
-- <sub>14 Dec</sub> &nbsp; Opened [spark-operator #3383](https://github.com/kubeflow/spark-operator/pull/3383) — Keep the server service selecting the pod after sparkVersion changes
-- <sub>14 Dec</sub> &nbsp; Opened [qutip #3170](https://github.com/qutip/qutip/pull/3170) — Keep tensor\_swap sparse with a new data.permute.tensor
-- <sub>14 Dec</sub> &nbsp; Opened [prometheus-operator #9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102) — Support inline TLS ca, cert and key in Alertmanager secret config
+- <sub>15 Dec</sub> &nbsp; Merged [hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663)
+- <sub>14 Dec</sub> &nbsp; Opened [MAPIE #1070](https://github.com/scikit-learn-contrib/MAPIE/pull/1070)
+- <sub>14 Dec</sub> &nbsp; Opened [spark-operator #3383](https://github.com/kubeflow/spark-operator/pull/3383)
+- <sub>14 Dec</sub> &nbsp; Opened [qutip #3170](https://github.com/qutip/qutip/pull/3170)
+- <sub>14 Dec</sub> &nbsp; Opened [prometheus-operator #9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102)
 
 [30 pull requests across 15 projects](activity/README.md) · [5 merged](activity/README.md#merged) · [20 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 

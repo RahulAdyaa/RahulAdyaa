@@ -37,6 +37,13 @@ def pr(number=7, state="open", user="org"):
 
 
 class ActivityTests(unittest.TestCase):
+    def test_titles_stay_in_log_only(self):
+        record = a.Entry(TIME, "100", "Opened", URL, "Keep values")
+        block = a.summary([record], {})
+        self.assertIn(f"1 Dec</sub> &nbsp; Opened [lib #7]({URL})", block)
+        self.assertNotIn(record.title, block)
+        self.assertIn(record.title, a.month_log("2026-12", [record]))
+
     def test_small_actions_update_month_link_without_displacing_code(self):
         push = event("PushEvent", head="f" * 40)
         star = event("WatchEvent") | {"id": "101"}
