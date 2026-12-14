@@ -112,54 +112,51 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
 - [**TerraNode**](https://github.com/RahulAdyaa/TerraNode) puts live flights and weather radar on the same 3D globe.
 - [**TaskForge**](https://github.com/RahulAdyaa/taskforge) helps plan work around priorities, time estimates and the tasks already on each teammate’s plate.
 
-## ◈ Tech Stack
+## Tech stack
 
-### 🧠 AI / ML
+### AI & Machine Learning
 
 <p>
-  <img src="assets/portfolio/python.svg" height="30" alt="Python">
-  <img src="assets/portfolio/pytorch.svg" height="30" alt="PyTorch">
-  <img src="assets/portfolio/huggingface.svg" height="30" alt="Hugging Face">
-  <img src="assets/portfolio/scikitlearn.svg" height="30" alt="scikit-learn">
-  <img src="assets/portfolio/numpy.svg" height="30" alt="NumPy">
-  <br>
-  <img src="assets/portfolio/nlp.svg" height="30" alt="NLP">
-  <img src="assets/portfolio/rag.svg" height="30" alt="Multimodal RAG">
-  <img src="assets/portfolio/hybrid.svg" height="30" alt="Hybrid search">
-  <img src="assets/portfolio/fine.svg" height="30" alt="LLM fine-tuning">
-  <img src="assets/portfolio/ragas.svg" height="30" alt="Ragas">
+  <img src="assets/portfolio/python.svg" width="152" alt="Python">
+  <img src="assets/portfolio/pytorch.svg" width="152" alt="PyTorch">
+  <img src="assets/portfolio/huggingface.svg" width="152" alt="Hugging Face">
+  <img src="assets/portfolio/scikitlearn.svg" width="152" alt="scikit-learn">
+  <img src="assets/portfolio/numpy.svg" width="152" alt="NumPy">
+  <img src="assets/portfolio/nlp.svg" width="152" alt="NLP">
+  <img src="assets/portfolio/rag.svg" width="152" alt="Multimodal RAG">
+  <img src="assets/portfolio/hybrid.svg" width="152" alt="Hybrid search">
+  <img src="assets/portfolio/fine.svg" width="152" alt="LLM fine-tuning">
+  <img src="assets/portfolio/ragas.svg" width="152" alt="Ragas">
 </p>
 
-### ⚙️ Systems & Backend
+### Systems & Backend
 
 <p>
-  <img src="assets/portfolio/cplusplus.svg" height="30" alt="C++">
-  <img src="assets/portfolio/fastapi.svg" height="30" alt="FastAPI">
-  <img src="assets/portfolio/django.svg" height="30" alt="Django">
-  <img src="assets/portfolio/nodedotjs.svg" height="30" alt="Node.js">
-  <img src="assets/portfolio/express.svg" height="30" alt="Express">
-  <br>
-  <img src="assets/portfolio/redis.svg" height="30" alt="Redis">
-  <img src="assets/portfolio/docker.svg" height="30" alt="Docker">
-  <img src="assets/portfolio/git.svg" height="30" alt="Git">
-  <img src="assets/portfolio/postman.svg" height="30" alt="Postman">
-  <img src="assets/portfolio/api.svg" height="30" alt="REST APIs">
+  <img src="assets/portfolio/cplusplus.svg" width="152" alt="C++">
+  <img src="assets/portfolio/fastapi.svg" width="152" alt="FastAPI">
+  <img src="assets/portfolio/django.svg" width="152" alt="Django">
+  <img src="assets/portfolio/nodedotjs.svg" width="152" alt="Node.js">
+  <img src="assets/portfolio/express.svg" width="152" alt="Express">
+  <img src="assets/portfolio/redis.svg" width="152" alt="Redis">
+  <img src="assets/portfolio/docker.svg" width="152" alt="Docker">
+  <img src="assets/portfolio/git.svg" width="152" alt="Git">
+  <img src="assets/portfolio/postman.svg" width="152" alt="Postman">
+  <img src="assets/portfolio/api.svg" width="152" alt="REST APIs">
 </p>
 
-### 🌐 Product & Data
+### Product & Data
 
 <p>
-  <img src="assets/portfolio/react.svg" height="30" alt="React">
-  <img src="assets/portfolio/nextdotjs.svg" height="30" alt="Next.js">
-  <img src="assets/portfolio/typescript.svg" height="30" alt="TypeScript">
-  <img src="assets/portfolio/javascript.svg" height="30" alt="JavaScript">
-  <img src="assets/portfolio/threedotjs.svg" height="30" alt="Three.js">
-  <br>
-  <img src="assets/portfolio/postgresql.svg" height="30" alt="PostgreSQL">
-  <img src="assets/portfolio/sql.svg" height="30" alt="SQL">
-  <img src="assets/portfolio/mongodb.svg" height="30" alt="MongoDB">
-  <img src="assets/portfolio/pgvector.svg" height="30" alt="pgvector">
-  <img src="assets/portfolio/chroma.svg" height="30" alt="ChromaDB">
+  <img src="assets/portfolio/react.svg" width="152" alt="React">
+  <img src="assets/portfolio/nextdotjs.svg" width="152" alt="Next.js">
+  <img src="assets/portfolio/typescript.svg" width="152" alt="TypeScript">
+  <img src="assets/portfolio/javascript.svg" width="152" alt="JavaScript">
+  <img src="assets/portfolio/threedotjs.svg" width="152" alt="Three.js">
+  <img src="assets/portfolio/postgresql.svg" width="152" alt="PostgreSQL">
+  <img src="assets/portfolio/sql.svg" width="152" alt="SQL">
+  <img src="assets/portfolio/mongodb.svg" width="152" alt="MongoDB">
+  <img src="assets/portfolio/pgvector.svg" width="152" alt="pgvector">
+  <img src="assets/portfolio/chroma.svg" width="152" alt="ChromaDB">
 </p>
 
 ## 📈 GitHub activity
