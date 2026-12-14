@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rahul-adya/"><img height="30" src="assets/portfolio/connect.svg" alt="LinkedIn"></a>&nbsp;
-  <a href="https://github.com/search?q=author%3ARahulAdyaa+is%3Apr+is%3Apublic+-user%3ARahulAdyaa&amp;type=pullrequests"><img height="30" src="assets/portfolio/pulls.svg" alt="Pull requests"></a>&nbsp;
+  <a href="mailto:rahuladyayt@gmail.com"><img height="30" src="assets/portfolio/mail.svg" alt="Mail"></a>&nbsp;
   <a href="activity/README.md"><img height="30" src="assets/portfolio/activity.svg" alt="Activity log"></a>
 </p>
 
