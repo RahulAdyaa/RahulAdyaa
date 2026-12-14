@@ -25,6 +25,14 @@ There’s a cost to sorting the entries. On a fully populated 1,024 × 1,024 mat
 
 My most practical side project is [**HomeAtlas**](https://github.com/RahulAdyaa/HomeAtlas). It’s the one that can tell you which drawer to open.
 
+## 💡 Patent
+
+<a href="https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5cIPIndia_Docs%5cPAT%5c2025%5c41_2025%5cOfficial+Journal+%2841-2025%29+10.10.2025%29+1st+part.pdf#page=176"><img src="assets/portfolio/mirror.svg" width="100%" alt="A Multimodal Health Monitoring System via Smart Mirror and Wearable Synchronization. Indian patent application 202511089243 A."></a>
+
+I’m a **co-inventor** of a health monitoring system developed at **Thapar Institute of Engineering and Technology**. A smartwatch sends health and activity readings wirelessly to a smart mirror, where you can see them alongside your reflection.
+
+**Filed** 18 September 2025 · **Published** 10 October 2025 · [Indian Patent Office Journal, 202511089243 A](https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5cIPIndia_Docs%5cPAT%5c2025%5c41_2025%5cOfficial+Journal+%2841-2025%29+10.10.2025%29+1st+part.pdf#page=176)
+
 ## 🌍 Open source
 
 <!-- upstream:start -->
@@ -104,20 +112,54 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
 - [**TerraNode**](https://github.com/RahulAdyaa/TerraNode) puts live flights and weather radar on the same 3D globe.
 - [**TaskForge**](https://github.com/RahulAdyaa/taskforge) helps plan work around priorities, time estimates and the tasks already on each teammate’s plate.
 
-## 🧰 My toolbox
+## ◈ Tech Stack
 
-<p align="center">
-  <img src="assets/portfolio/python.svg" height="31" alt="Python">
-  <img src="assets/portfolio/numpy.svg" height="31" alt="NumPy">
-  <img src="assets/portfolio/pytorch.svg" height="31" alt="PyTorch">
-  <img src="assets/portfolio/huggingface.svg" height="31" alt="Hugging Face">
-  <img src="assets/portfolio/fastapi.svg" height="31" alt="FastAPI">
+### 🧠 AI / ML
+
+<p>
+  <img src="assets/portfolio/python.svg" height="30" alt="Python">
+  <img src="assets/portfolio/pytorch.svg" height="30" alt="PyTorch">
+  <img src="assets/portfolio/huggingface.svg" height="30" alt="Hugging Face">
+  <img src="assets/portfolio/scikitlearn.svg" height="30" alt="scikit-learn">
+  <img src="assets/portfolio/numpy.svg" height="30" alt="NumPy">
   <br>
-  <img src="assets/portfolio/typescript.svg" height="31" alt="TypeScript">
-  <img src="assets/portfolio/react.svg" height="31" alt="React">
-  <img src="assets/portfolio/postgresql.svg" height="31" alt="PostgreSQL">
-  <img src="assets/portfolio/docker.svg" height="31" alt="Docker">
-  <img src="assets/portfolio/git.svg" height="31" alt="Git">
+  <img src="assets/portfolio/nlp.svg" height="30" alt="NLP">
+  <img src="assets/portfolio/rag.svg" height="30" alt="Multimodal RAG">
+  <img src="assets/portfolio/hybrid.svg" height="30" alt="Hybrid search">
+  <img src="assets/portfolio/fine.svg" height="30" alt="LLM fine-tuning">
+  <img src="assets/portfolio/ragas.svg" height="30" alt="Ragas">
+</p>
+
+### ⚙️ Systems & Backend
+
+<p>
+  <img src="assets/portfolio/cplusplus.svg" height="30" alt="C++">
+  <img src="assets/portfolio/fastapi.svg" height="30" alt="FastAPI">
+  <img src="assets/portfolio/django.svg" height="30" alt="Django">
+  <img src="assets/portfolio/nodedotjs.svg" height="30" alt="Node.js">
+  <img src="assets/portfolio/express.svg" height="30" alt="Express">
+  <br>
+  <img src="assets/portfolio/redis.svg" height="30" alt="Redis">
+  <img src="assets/portfolio/docker.svg" height="30" alt="Docker">
+  <img src="assets/portfolio/git.svg" height="30" alt="Git">
+  <img src="assets/portfolio/postman.svg" height="30" alt="Postman">
+  <img src="assets/portfolio/api.svg" height="30" alt="REST APIs">
+</p>
+
+### 🌐 Product & Data
+
+<p>
+  <img src="assets/portfolio/react.svg" height="30" alt="React">
+  <img src="assets/portfolio/nextdotjs.svg" height="30" alt="Next.js">
+  <img src="assets/portfolio/typescript.svg" height="30" alt="TypeScript">
+  <img src="assets/portfolio/javascript.svg" height="30" alt="JavaScript">
+  <img src="assets/portfolio/threedotjs.svg" height="30" alt="Three.js">
+  <br>
+  <img src="assets/portfolio/postgresql.svg" height="30" alt="PostgreSQL">
+  <img src="assets/portfolio/sql.svg" height="30" alt="SQL">
+  <img src="assets/portfolio/mongodb.svg" height="30" alt="MongoDB">
+  <img src="assets/portfolio/pgvector.svg" height="30" alt="pgvector">
+  <img src="assets/portfolio/chroma.svg" height="30" alt="ChromaDB">
 </p>
 
 ## 📈 GitHub activity
@@ -133,7 +175,7 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
 
 [30 pull requests across 15 projects](activity/README.md) · [4 merged](activity/README.md#merged) · [21 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 105 events](activity/2026-12.md)
+[December 2026 activity · 107 events](activity/2026-12.md)
 <!-- activity:end -->
 
 ---
