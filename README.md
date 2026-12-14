@@ -36,19 +36,19 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 30 pull requests, 4 merged, 21 open, 15 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 30 pull requests, 5 merged, 20 open, 15 projects." /></a>
 
 ### Recently merged
 
 | Pull request | What changed |
 | --- | --- |
+| [**hls4ml**&nbsp;#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) | Fix the PyTorch einsum output shape and drop its batch axis |
 | [**Prometheus Operator**&nbsp;#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) | Alertmanager rejected Rocket.Chat alerts because two unsupported flags appeared in the config. I left them out when unset. [Test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) |
 | [**aeon**&nbsp;#4158](https://github.com/aeon-toolkit/aeon/pull/4158) | I gave the RehabPile test its own temporary directory so files from one run can’t affect the next. [Test](https://github.com/aeon-toolkit/aeon/blob/2c5e135ac0be0f8db5dedbfc92c477f77d5950aa/aeon/datasets/tests/test_rehabpile_loader.py#L98-L112) |
 | [**aeon**&nbsp;#4159](https://github.com/aeon-toolkit/aeon/pull/4159) | A time limit could carry over to the next training run. HIVE-COTE now copies the caller’s settings before changing them. [Test](https://github.com/aeon-toolkit/aeon/blob/bde2d3bc189cde284d4c4a1db6595d90a65892ee/aeon/classification/hybrid/tests/test_hc.py#L145) |
-| [**QuTiP**&nbsp;#3138](https://github.com/qutip/qutip/pull/3138) | Importing `loky` could crash a parallel job before it started. I fixed the resource tracker check and added two MPI tests. [Test](https://github.com/qutip/qutip/blob/d9f94e80021cd5f2469e2eff6c6de30354c99ada/tests/solver/test_parallel.py#L227-L254) |
 
 <details>
-<summary><b>21 open pull requests</b> grouped by project</summary>
+<summary><b>20 open pull requests</b> grouped by project</summary>
 
 | Project | Pull requests |
 | --- | --- |
@@ -56,7 +56,6 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 | [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | [#9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102) · [#9092](https://github.com/prometheus-operator/prometheus-operator/pull/9092) · [#9089](https://github.com/prometheus-operator/prometheus-operator/pull/9089) |
 | [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) | [#6247](https://github.com/pybamm-team/PyBaMM/pull/6247) · [#6232](https://github.com/pybamm-team/PyBaMM/pull/6232) · [#6194](https://github.com/pybamm-team/PyBaMM/pull/6194) |
 | [apache/parquet-java](https://github.com/apache/parquet-java) | [#4031](https://github.com/apache/parquet-java/pull/4031) |
-| [fastmachinelearning/hls4ml](https://github.com/fastmachinelearning/hls4ml) | [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) |
 | [kubeflow/spark-operator](https://github.com/kubeflow/spark-operator) | [#3383](https://github.com/kubeflow/spark-operator/pull/3383) |
 | [mlpack/mlpack](https://github.com/mlpack/mlpack) | [#4292](https://github.com/mlpack/mlpack/pull/4292) |
 | [mne-tools/mne-python](https://github.com/mne-tools/mne-python) | [#14681](https://github.com/mne-tools/mne-python/pull/14681) |
@@ -164,15 +163,15 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
 [![Daily public GitHub events over the two weeks ending on my latest active day](activity/fortnight.svg)](activity/README.md)
 
 <!-- activity:start -->
+- <sub>15 Dec</sub> &nbsp; Merged [hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) — Fix the PyTorch einsum output shape and drop its batch axis
 - <sub>14 Dec</sub> &nbsp; Opened [MAPIE #1070](https://github.com/scikit-learn-contrib/MAPIE/pull/1070) — Accept the maximum feasible split conformal confidence level
 - <sub>14 Dec</sub> &nbsp; Opened [spark-operator #3383](https://github.com/kubeflow/spark-operator/pull/3383) — Keep the server service selecting the pod after sparkVersion changes
 - <sub>14 Dec</sub> &nbsp; Opened [qutip #3170](https://github.com/qutip/qutip/pull/3170) — Keep tensor\_swap sparse with a new data.permute.tensor
 - <sub>14 Dec</sub> &nbsp; Opened [prometheus-operator #9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102) — Support inline TLS ca, cert and key in Alertmanager secret config
-- <sub>14 Dec</sub> &nbsp; Merged [prometheus-operator #9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) — Don't emit unset Rocket.Chat action flags
 
-[30 pull requests across 15 projects](activity/README.md) · [4 merged](activity/README.md#merged) · [21 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
+[30 pull requests across 15 projects](activity/README.md) · [5 merged](activity/README.md#merged) · [20 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 108 events](activity/2026-12.md)
+[December 2026 activity · 109 events](activity/2026-12.md)
 <!-- activity:end -->
 
 ---

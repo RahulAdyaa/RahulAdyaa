@@ -10,6 +10,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Merged
 
+- [fastmachinelearning/hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) — Fix the PyTorch einsum output shape and drop its batch axis
 - [prometheus-operator/prometheus-operator #9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) — don't emit unset Rocket.Chat action flags
 - [aeon-toolkit/aeon #4158](https://github.com/aeon-toolkit/aeon/pull/4158) — Isolate the RehabPile metadata test with tmp\_path
 - [aeon-toolkit/aeon #4159](https://github.com/aeon-toolkit/aeon/pull/4159) — Stop HIVECOTEV2 contracting from writing into the component param dicts
@@ -29,7 +30,6 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 - [aeon-toolkit/aeon #4164](https://github.com/aeon-toolkit/aeon/pull/4164) — Stop SFAFast fit from overwriting its window\_size and feature selection parameters
 - [pybamm-team/PyBaMM #6247](https://github.com/pybamm-team/PyBaMM/pull/6247) — put electrical conductivities in the electrical category
 - [prometheus-operator/prometheus-operator #9089](https://github.com/prometheus-operator/prometheus-operator/pull/9089) — support receiver labels in Alertmanager secret config
-- [fastmachinelearning/hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) — Fix the PyTorch einsum output shape and drop its batch axis
 - [aeon-toolkit/aeon #4160](https://github.com/aeon-toolkit/aeon/pull/4160) — Zero SFA's Nyquist imaginary coefficient so words match with and without numba
 - [aeon-toolkit/aeon #4157](https://github.com/aeon-toolkit/aeon/pull/4157) — Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks
 - [pybamm-team/PyBaMM #6232](https://github.com/pybamm-team/PyBaMM/pull/6232) — accept mAh and mV in experiment terminations
