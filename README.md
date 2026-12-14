@@ -172,7 +172,7 @@ A PDF search tool for when you remember the idea but forget the wording. A cross
 
 [30 pull requests across 15 projects](activity/README.md) · [4 merged](activity/README.md#merged) · [21 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 107 events](activity/2026-12.md)
+[December 2026 activity · 108 events](activity/2026-12.md)
 <!-- activity:end -->
 
 ---
