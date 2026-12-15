@@ -198,22 +198,22 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[![14 Dec 2025 – 14 Dec 2026. Contributions 402, Active days 62, Current streak 8 days, Longest streak 8 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
+[![14 Dec 2025 – 15 Dec 2026. Contributions 408, Active days 63, Current streak 9 days, Longest streak 9 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>15 Dec</sub> &nbsp; Commented on [mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681#issuecomment-7713830587)
 - <sub>15 Dec</sub> &nbsp; Merged [hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663)
 - <sub>14 Dec</sub> &nbsp; Opened [MAPIE #1070](https://github.com/scikit-learn-contrib/MAPIE/pull/1070)
 - <sub>14 Dec</sub> &nbsp; Opened [spark-operator #3383](https://github.com/kubeflow/spark-operator/pull/3383)
 - <sub>14 Dec</sub> &nbsp; Opened [qutip #3170](https://github.com/qutip/qutip/pull/3170)
-- <sub>14 Dec</sub> &nbsp; Opened [prometheus-operator #9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102)
 
 [30 pull requests across 15 projects](activity/README.md) · [5 merged](activity/README.md#merged) · [20 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 109 events](activity/2026-12.md)
+[December 2026 activity · 110 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
