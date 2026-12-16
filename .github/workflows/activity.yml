@@ -2,8 +2,14 @@ name: Update public activity
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    # Try at :04, :24 and :44 IST in case GitHub drops a scheduled event.
+    - cron: '14,34,54 * * * *'
   workflow_dispatch:
+    inputs:
+      if_due:
+        description: Skip if a refresh already succeeded this hour (India time)
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -12,6 +18,7 @@ on:
       - 'README.md'
 
 permissions:
+  actions: read
   contents: write
 
 concurrency:
@@ -24,18 +31,42 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Check for a successful refresh this hour
+        id: hourly
+        if: github.event_name == 'schedule' || inputs.if_due
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Kolkata
+        run: |
+          # A successful refresh may have nothing to commit. On API failure
+          # refresh anyway, since publishing unchanged files is a no-op.
+          if last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/activity.yml/runs?branch=main&status=success&per_page=1" --jq '.workflow_runs[0].created_at // empty'); then
+            if [[ -n "$last" && "$(date -d "$last" +%F-%H)" == "$(date +%F-%H)" ]]; then
+              echo "Already refreshed this hour ($last)"
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "::warning::Could not check refresh history. Refreshing now."
+          fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.hourly.outputs.skip != 'true'
+        with:
+          ref: main
       - name: Test activity formatting
+        if: steps.hourly.outputs.skip != 'true'
         run: python3 -B -m unittest discover -s scripts
       - name: Read public events and refresh pull requests
+        if: steps.hourly.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -B scripts/activity.py
       - name: Refresh contribution calendar and project languages
+        if: steps.hourly.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -B scripts/profile_stats.py
       - name: Publish changes
+        if: steps.hourly.outputs.skip != 'true'
         run: |
           git add -- README.md activity/
           if git diff --cached --quiet; then
