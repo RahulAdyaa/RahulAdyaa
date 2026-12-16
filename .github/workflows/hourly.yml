@@ -1,0 +1,86 @@
+name: Hourly profile backup
+
+on:
+  # Replenish the backup even if a previous dispatch failed. The normal
+  # profile schedule in activity.yml also runs independently of this timer.
+  schedule:
+    - cron: '41 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      start_now:
+        description: Start the timer immediately with an initial profile check
+        type: boolean
+        default: false
+      remaining:
+        description: Maximum additional checks before the next scheduled restart
+        type: number
+        default: 72
+
+# Keep one timer, with at most one successor. No checkout or personal token.
+concurrency:
+  group: profile-hourly-backup
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+
+jobs:
+  timer:
+    if: >-
+      github.repository == 'RahulAdyaa/RahulAdyaa' && github.ref == 'refs/heads/main'
+      && !github.event.repository.private && !inputs.start_now
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    # GitHub waits 50 minutes before allocating a runner. This leaves
+    # 10 minutes for queuing and drift within each IST calendar hour.
+    environment:
+      name: profile-hourly
+      deployment: false
+    steps: &check
+      - name: Check the timer and queue the next check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REMAINING: ${{ github.event_name == 'schedule' && 72 || inputs.remaining }}
+          START_NOW: ${{ inputs.start_now }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions"
+          if [[ "$START_NOW" != true ]]; then
+            created=$(gh api "$api/runs/$GITHUB_RUN_ID" --jq .created_at)
+            if (( $(date +%s) - $(date -d "$created" +%s) < 2700 )); then
+              echo "::error::Check the profile-hourly environment wait timer. Stopping early dispatch."
+              exit 1
+            fi
+          fi
+          if ! [[ "$REMAINING" =~ ^[0-9]{1,2}$ ]] || (( REMAINING > 72 )); then
+            echo "::error::Expected between 0 and 72 remaining checks."
+            exit 1
+          fi
+
+          # A pending scheduled run takes over with a fresh budget. Never
+          # replace it with a continuation or create an unbounded chain.
+          clock="$api/workflows/hourly.yml"
+          pending=$(gh api "$clock/runs?branch=main&status=pending&per_page=5" \
+            --jq ".workflow_runs[] | select(.id != $GITHUB_RUN_ID) | .id")
+          if [[ -n "$pending" ]]; then
+            echo "Next timer already pending: $pending"
+          elif (( REMAINING > 0 )); then
+            gh api --method POST "$clock/dispatches" -f ref=main \
+              -f "inputs[remaining]=$((REMAINING - 1))"
+          else
+            echo "::warning::Backup limit reached. The next schedule will restart it."
+          fi
+      - name: Request a refresh unless this hour already succeeded
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST "repos/$GITHUB_REPOSITORY/actions/workflows/activity.yml/dispatches" \
+            -f ref=main -f 'inputs[if_due]=true'
+
+  start:
+    if: >-
+      github.repository == 'RahulAdyaa/RahulAdyaa' && github.ref == 'refs/heads/main'
+      && !github.event.repository.private && inputs.start_now && github.actor == 'RahulAdyaa'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps: *check
