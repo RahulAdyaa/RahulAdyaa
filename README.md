@@ -101,14 +101,14 @@ On an 8,192-dimensional Heisenberg chain, the swap went from **771 ms to 4.7 ms*
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 32 pull requests, 5 merged, 22 open, 15 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 32 pull requests, 6 merged, 21 open, 15 projects." /></a>
 
 | Project | What I changed | Status |
 | --- | --- | --- |
+| **parquet-java** | GH-3289: Test geospatial-stats through the Parquet CLI [#4031](https://github.com/apache/parquet-java/pull/4031) | 1&nbsp;merged |
 | **hls4ml** | Fixed the output shape of PyTorch `einsum` layers. [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) · [test](https://github.com/fastmachinelearning/hls4ml/blob/8fd21151f8a77f590e7ad2c1cb67b67bd09e294a/test/pytest/test_pytorch_api.py#L1095-L1141) | 1&nbsp;merged |
 | **Prometheus Operator** | Kept unsupported flags out of Rocket.Chat alert configs. [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) · [test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) | 1&nbsp;merged<br>3&nbsp;open |
 | **aeon** | Isolated the RehabPile test files. [#4158](https://github.com/aeon-toolkit/aeon/pull/4158) · [test](https://github.com/aeon-toolkit/aeon/blob/2c5e135ac0be0f8db5dedbfc92c477f77d5950aa/aeon/datasets/tests/test_rehabpile_loader.py#L98-L112)<br>Stopped training time limits from leaking into later runs. [#4159](https://github.com/aeon-toolkit/aeon/pull/4159) · [test](https://github.com/aeon-toolkit/aeon/blob/bde2d3bc189cde284d4c4a1db6595d90a65892ee/aeon/classification/hybrid/tests/test_hc.py#L145) | 2&nbsp;merged<br>7&nbsp;open |
-| **QuTiP** | Fixed an MPI startup crash after importing `loky`. [#3138](https://github.com/qutip/qutip/pull/3138) · [test](https://github.com/qutip/qutip/blob/d9f94e80021cd5f2469e2eff6c6de30354c99ada/tests/solver/test_parallel.py#L227-L254) | 1&nbsp;merged<br>1&nbsp;open |
 <!-- upstream:end -->
 
 ## 💡 Patent application
@@ -198,22 +198,22 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[![14 Dec 2025 – 16 Dec 2026. Contributions 410, Active days 63, Current streak 9 days, Longest streak 9 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
+[![14 Dec 2025 – 16 Dec 2026. Contributions 411, Active days 64, Current streak 10 days, Longest streak 10 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>16 Dec</sub> &nbsp; Merged [parquet-java #4031](https://github.com/apache/parquet-java/pull/4031)
 - <sub>15 Dec</sub> &nbsp; Opened [PyBaMM #6275](https://github.com/pybamm-team/PyBaMM/pull/6275)
 - <sub>15 Dec</sub> &nbsp; Opened [PyBaMM #6274](https://github.com/pybamm-team/PyBaMM/pull/6274)
 - <sub>15 Dec</sub> &nbsp; Commented on [mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681#issuecomment-7713830587)
 - <sub>15 Dec</sub> &nbsp; Merged [hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663)
-- <sub>14 Dec</sub> &nbsp; Opened [MAPIE #1070](https://github.com/scikit-learn-contrib/MAPIE/pull/1070)
 
-[32 pull requests across 15 projects](activity/README.md) · [5 merged](activity/README.md#merged) · [22 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
+[32 pull requests across 15 projects](activity/README.md) · [6 merged](activity/README.md#merged) · [21 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 118 events](activity/2026-12.md)
+[December 2026 activity · 119 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>

@@ -12,6 +12,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Merged
 
+- [apache/parquet-java #4031](https://github.com/apache/parquet-java/pull/4031) — GH-3289: Test geospatial-stats through the Parquet CLI
 - [fastmachinelearning/hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) — Fix the PyTorch einsum output shape and drop its batch axis
 - [prometheus-operator/prometheus-operator #9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) — don't emit unset Rocket.Chat action flags
 - [aeon-toolkit/aeon #4158](https://github.com/aeon-toolkit/aeon/pull/4158) — Isolate the RehabPile metadata test with tmp\_path
@@ -37,7 +38,6 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 - [aeon-toolkit/aeon #4160](https://github.com/aeon-toolkit/aeon/pull/4160) — Zero SFA's Nyquist imaginary coefficient so words match with and without numba
 - [aeon-toolkit/aeon #4157](https://github.com/aeon-toolkit/aeon/pull/4157) — Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks
 - [pybamm-team/PyBaMM #6232](https://github.com/pybamm-team/PyBaMM/pull/6232) — accept mAh and mV in experiment terminations
-- [apache/parquet-java #4031](https://github.com/apache/parquet-java/pull/4031) — GH-3289: Test geospatial-stats through the Parquet CLI
 - [mne-tools/mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681) — Fix directive formatting check only looking at start of source
 - [scikit-hep/awkward #4652](https://github.com/scikit-hep/awkward/pull/4652) — keep NumPy number dtypes in ArrayBuilder and ak.from\_iter
 - [mlpack/mlpack #4292](https://github.com/mlpack/mlpack/pull/4292) — Fix categorical CSV loading of blank lines and malformed input
