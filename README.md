@@ -101,7 +101,7 @@ On an 8,192-dimensional Heisenberg chain, the swap went from **771 ms to 4.7 ms*
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 30 pull requests, 5 merged, 20 open, 15 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 32 pull requests, 5 merged, 22 open, 15 projects." /></a>
 
 | Project | What I changed | Status |
 | --- | --- | --- |
@@ -198,22 +198,22 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[![14 Dec 2025 – 15 Dec 2026. Contributions 408, Active days 63, Current streak 9 days, Longest streak 9 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
+[![14 Dec 2025 – 16 Dec 2026. Contributions 410, Active days 63, Current streak 9 days, Longest streak 9 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>15 Dec</sub> &nbsp; Opened [PyBaMM #6275](https://github.com/pybamm-team/PyBaMM/pull/6275)
+- <sub>15 Dec</sub> &nbsp; Opened [PyBaMM #6274](https://github.com/pybamm-team/PyBaMM/pull/6274)
 - <sub>15 Dec</sub> &nbsp; Commented on [mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681#issuecomment-7713830587)
 - <sub>15 Dec</sub> &nbsp; Merged [hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663)
 - <sub>14 Dec</sub> &nbsp; Opened [MAPIE #1070](https://github.com/scikit-learn-contrib/MAPIE/pull/1070)
-- <sub>14 Dec</sub> &nbsp; Opened [spark-operator #3383](https://github.com/kubeflow/spark-operator/pull/3383)
-- <sub>14 Dec</sub> &nbsp; Opened [qutip #3170](https://github.com/qutip/qutip/pull/3170)
 
-[30 pull requests across 15 projects](activity/README.md) · [5 merged](activity/README.md#merged) · [20 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
+[32 pull requests across 15 projects](activity/README.md) · [5 merged](activity/README.md#merged) · [22 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 110 events](activity/2026-12.md)
+[December 2026 activity · 118 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
