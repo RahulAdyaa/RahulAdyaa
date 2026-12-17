@@ -205,15 +205,15 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>17 Dec</sub> &nbsp; Pushed to [opentelemetry-python-genai 5da8755](https://github.com/RahulAdyaa/opentelemetry-python-genai/compare/2e6124f50fdd8c6ccdfc19eb12a4384225474c01...5da87559937e968d67475612908d020a871de5fa)
 - <sub>17 Dec</sub> &nbsp; Opened [qutip #3186](https://github.com/qutip/qutip/pull/3186)
 - <sub>17 Dec</sub> &nbsp; Opened [aeon #4191](https://github.com/aeon-toolkit/aeon/pull/4191)
 - <sub>17 Dec</sub> &nbsp; Opened [aeon #4190](https://github.com/aeon-toolkit/aeon/pull/4190)
 - <sub>17 Dec</sub> &nbsp; Commented on [aeon #3719](https://github.com/aeon-toolkit/aeon/issues/3719#issuecomment-7803902566)
-- <sub>16 Dec</sub> &nbsp; Merged [parquet-java #4031](https://github.com/apache/parquet-java/pull/4031)
 
 [35 pull requests across 15 projects](activity/README.md) · [6 merged](activity/README.md#merged) · [24 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 124 events](activity/2026-12.md)
+[December 2026 activity · 125 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
