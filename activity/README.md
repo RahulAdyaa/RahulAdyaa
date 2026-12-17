@@ -21,6 +21,8 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Open
 
+- [qutip/qutip #3186](https://github.com/qutip/qutip/pull/3186) — Clear stale output from EnhancedTextProgressBar
+- [aeon-toolkit/aeon #4191](https://github.com/aeon-toolkit/aeon/pull/4191) — Validate label and prediction lengths in anomaly detection metrics
 - [aeon-toolkit/aeon #4190](https://github.com/aeon-toolkit/aeon/pull/4190) — Preserve float32 output in AutoCorrelationSeriesTransformer
 - [pybamm-team/PyBaMM #6275](https://github.com/pybamm-team/PyBaMM/pull/6275) — reject x-lumped thermal with 3D current collectors
 - [pybamm-team/PyBaMM #6274](https://github.com/pybamm-team/PyBaMM/pull/6274) — read a time integral in an expression when its integrand is 0-d
