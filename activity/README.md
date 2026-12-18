@@ -21,6 +21,8 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Open
 
+- [pybamm-team/PyBaMM #6311](https://github.com/pybamm-team/PyBaMM/pull/6311) — reject step temperatures at or below absolute zero
+- [pybamm-team/PyBaMM #6310](https://github.com/pybamm-team/PyBaMM/pull/6310) — read NaN and empty times from IDAKLU Hermite data without crashing
 - [scikit-learn-contrib/MAPIE #1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078) — Fix the latest Python canary build of sparsediffpy
 - [qutip/qutip #3186](https://github.com/qutip/qutip/pull/3186) — Clear stale output from EnhancedTextProgressBar
 - [aeon-toolkit/aeon #4191](https://github.com/aeon-toolkit/aeon/pull/4191) — Validate label and prediction lengths in anomaly detection metrics
