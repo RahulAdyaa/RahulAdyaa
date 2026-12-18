@@ -12,6 +12,8 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Merged
 
+- [aeon-toolkit/aeon #4160](https://github.com/aeon-toolkit/aeon/pull/4160) — Zero SFA's Nyquist imaginary coefficient so words match with and without numba
+- [aeon-toolkit/aeon #4157](https://github.com/aeon-toolkit/aeon/pull/4157) — Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks
 - [apache/parquet-java #4031](https://github.com/apache/parquet-java/pull/4031) — GH-3289: Test geospatial-stats through the Parquet CLI
 - [fastmachinelearning/hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) — Fix the PyTorch einsum output shape and drop its batch axis
 - [prometheus-operator/prometheus-operator #9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) — don't emit unset Rocket.Chat action flags
@@ -41,8 +43,6 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 - [aeon-toolkit/aeon #4164](https://github.com/aeon-toolkit/aeon/pull/4164) — Stop SFAFast fit from overwriting its window\_size and feature selection parameters
 - [pybamm-team/PyBaMM #6247](https://github.com/pybamm-team/PyBaMM/pull/6247) — put electrical conductivities in the electrical category
 - [prometheus-operator/prometheus-operator #9089](https://github.com/prometheus-operator/prometheus-operator/pull/9089) — support receiver labels in Alertmanager secret config
-- [aeon-toolkit/aeon #4160](https://github.com/aeon-toolkit/aeon/pull/4160) — Zero SFA's Nyquist imaginary coefficient so words match with and without numba
-- [aeon-toolkit/aeon #4157](https://github.com/aeon-toolkit/aeon/pull/4157) — Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks
 - [pybamm-team/PyBaMM #6232](https://github.com/pybamm-team/PyBaMM/pull/6232) — accept mAh and mV in experiment terminations
 - [mne-tools/mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681) — Fix directive formatting check only looking at start of source
 - [scikit-hep/awkward #4652](https://github.com/scikit-hep/awkward/pull/4652) — keep NumPy number dtypes in ArrayBuilder and ak.from\_iter

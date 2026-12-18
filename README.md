@@ -101,14 +101,14 @@ On an 8,192-dimensional Heisenberg chain, the swap went from **771 ms to 4.7 ms*
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 38 pull requests, 6 merged, 27 open, 15 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 38 pull requests, 8 merged, 25 open, 15 projects." /></a>
 
 | Project | What I changed | Status |
 | --- | --- | --- |
+| **aeon** | Zero SFA's Nyquist imaginary coefficient so words match with and without numba [#4160](https://github.com/aeon-toolkit/aeon/pull/4160)<br>Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks [#4157](https://github.com/aeon-toolkit/aeon/pull/4157)<br>Isolated the RehabPile test files. [#4158](https://github.com/aeon-toolkit/aeon/pull/4158) · [test](https://github.com/aeon-toolkit/aeon/blob/2c5e135ac0be0f8db5dedbfc92c477f77d5950aa/aeon/datasets/tests/test_rehabpile_loader.py#L98-L112)<br>Stopped training time limits from leaking into later runs. [#4159](https://github.com/aeon-toolkit/aeon/pull/4159) · [test](https://github.com/aeon-toolkit/aeon/blob/bde2d3bc189cde284d4c4a1db6595d90a65892ee/aeon/classification/hybrid/tests/test_hc.py#L145) | 4&nbsp;merged<br>7&nbsp;open |
 | **parquet-java** | GH-3289: Test geospatial-stats through the Parquet CLI [#4031](https://github.com/apache/parquet-java/pull/4031) | 1&nbsp;merged |
 | **hls4ml** | Fixed the output shape of PyTorch `einsum` layers. [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) · [test](https://github.com/fastmachinelearning/hls4ml/blob/8fd21151f8a77f590e7ad2c1cb67b67bd09e294a/test/pytest/test_pytorch_api.py#L1095-L1141) | 1&nbsp;merged |
 | **Prometheus Operator** | Kept unsupported flags out of Rocket.Chat alert configs. [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) · [test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) | 1&nbsp;merged<br>3&nbsp;open |
-| **aeon** | Isolated the RehabPile test files. [#4158](https://github.com/aeon-toolkit/aeon/pull/4158) · [test](https://github.com/aeon-toolkit/aeon/blob/2c5e135ac0be0f8db5dedbfc92c477f77d5950aa/aeon/datasets/tests/test_rehabpile_loader.py#L98-L112)<br>Stopped training time limits from leaking into later runs. [#4159](https://github.com/aeon-toolkit/aeon/pull/4159) · [test](https://github.com/aeon-toolkit/aeon/blob/bde2d3bc189cde284d4c4a1db6595d90a65892ee/aeon/classification/hybrid/tests/test_hc.py#L145) | 2&nbsp;merged<br>9&nbsp;open |
 <!-- upstream:end -->
 
 ## 💡 Patent application
@@ -205,15 +205,15 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>19 Dec</sub> &nbsp; Merged [aeon #4160](https://github.com/aeon-toolkit/aeon/pull/4160)
+- <sub>19 Dec</sub> &nbsp; Merged [aeon #4157](https://github.com/aeon-toolkit/aeon/pull/4157)
 - <sub>18 Dec</sub> &nbsp; Opened [PyBaMM #6311](https://github.com/pybamm-team/PyBaMM/pull/6311)
 - <sub>18 Dec</sub> &nbsp; Opened [PyBaMM #6310](https://github.com/pybamm-team/PyBaMM/pull/6310)
-- <sub>18 Dec</sub> &nbsp; Commented on [aeon #4157](https://github.com/aeon-toolkit/aeon/pull/4157#issuecomment-7846219914)
 - <sub>18 Dec</sub> &nbsp; Commented on [MAPIE #1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078#issuecomment-7819175398)
-- <sub>18 Dec</sub> &nbsp; Commented on [MAPIE #1070](https://github.com/scikit-learn-contrib/MAPIE/pull/1070#issuecomment-7819173602)
 
-[38 pull requests across 15 projects](activity/README.md) · [6 merged](activity/README.md#merged) · [27 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
+[38 pull requests across 15 projects](activity/README.md) · [8 merged](activity/README.md#merged) · [25 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 135 events](activity/2026-12.md)
+[December 2026 activity · 137 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
