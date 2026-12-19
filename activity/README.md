@@ -23,6 +23,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Open
 
+- [dapr/dapr-agents #1024](https://github.com/dapr/dapr-agents/pull/1024) — report gen\_ai.provider.name for every chat client
 - [pybamm-team/PyBaMM #6311](https://github.com/pybamm-team/PyBaMM/pull/6311) — reject step temperatures at or below absolute zero
 - [pybamm-team/PyBaMM #6310](https://github.com/pybamm-team/PyBaMM/pull/6310) — read NaN and empty times from IDAKLU Hermite data without crashing
 - [scikit-learn-contrib/MAPIE #1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078) — Fix the latest Python canary build of sparsediffpy

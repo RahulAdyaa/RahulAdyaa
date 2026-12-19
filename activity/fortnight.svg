@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-labelledby="title" font-family="Arial, sans-serif" fill="#fff">
 <rect width="1000" height="220" rx="19" fill="#102740"/>
-<title id="title">137 public events from 6 Dec – 19 Dec 2026. Daily counts — 6 Dec (0), 7 Dec (9), 8 Dec (10), 9 Dec (3), 10 Dec (2), 11 Dec (10), 12 Dec (22), 13 Dec (42), 14 Dec (16), 15 Dec (5), 16 Dec (1), 17 Dec (8), 18 Dec (7), 19 Dec (2).</title>
-<text x="36" y="45" font-weight="bold" font-size="32">137 public events</text>
+<title id="title">141 public events from 6 Dec – 19 Dec 2026. Daily counts — 6 Dec (0), 7 Dec (9), 8 Dec (10), 9 Dec (3), 10 Dec (2), 11 Dec (10), 12 Dec (22), 13 Dec (42), 14 Dec (16), 15 Dec (5), 16 Dec (1), 17 Dec (8), 18 Dec (7), 19 Dec (6).</title>
+<text x="36" y="45" font-weight="bold" font-size="32">141 public events</text>
 <text x="964" y="44" fill="#c4d4ee" text-anchor="end" font-size="25">6 Dec – 19 Dec 2026</text>
 <g text-anchor="middle" font-size="22">
 <rect x="50" y="161" width="42" height="3" rx="1.5" fill="#41567b"/>
@@ -42,8 +42,8 @@
 <rect x="842" y="151" width="42" height="13" rx="6" fill="#8ec9ef"/>
 <text x="863" y="143" font-size="22" font-weight="bold">7</text>
 <text x="863" y="198" fill="#c4d4ee">18</text>
-<rect x="908" y="160" width="42" height="4" rx="2" fill="#8ec9ef"/>
-<text x="929" y="152" font-size="22" font-weight="bold">2</text>
+<rect x="908" y="153" width="42" height="11" rx="5.5" fill="#8ec9ef"/>
+<text x="929" y="145" font-size="22" font-weight="bold">6</text>
 <text x="929" y="198" fill="#c4d4ee">19</text>
 </g>
 </svg>
