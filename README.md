@@ -198,7 +198,7 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[![14 Dec 2025 – 19 Dec 2026. Contributions 424, Active days 67, Current streak 13 days, Longest streak 13 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
+[![21 Dec 2025 – 20 Dec 2026. Contributions 424, Active days 67, Current streak 13 days, Longest streak 13 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
@@ -209,11 +209,11 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 - <sub>19 Dec</sub> &nbsp; Commented on [dapr-agents #1023](https://github.com/dapr/dapr-agents/issues/1023#issuecomment-7866863426)
 - <sub>19 Dec</sub> &nbsp; Merged [aeon #4160](https://github.com/aeon-toolkit/aeon/pull/4160)
 - <sub>19 Dec</sub> &nbsp; Merged [aeon #4157](https://github.com/aeon-toolkit/aeon/pull/4157)
-- <sub>18 Dec</sub> &nbsp; Opened [PyBaMM #6311](https://github.com/pybamm-team/PyBaMM/pull/6311)
+- <sub>18 Dec</sub> &nbsp; Pushed to [PyBaMM 1126f0c](https://github.com/RahulAdyaa/PyBaMM/compare/287dcaad7275d622a9c575ddf7bcc41faf43237d...1126f0c3f77ca65ac7cfa1147ef2aa317d6598e4)
 
 [39 pull requests across 16 projects](activity/README.md) · [8 merged](activity/README.md#merged) · [26 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 142 events](activity/2026-12.md)
+[December 2026 activity · 143 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
