@@ -23,6 +23,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Open
 
+- [aeon-toolkit/aeon #4201](https://github.com/aeon-toolkit/aeon/pull/4201) — Raise a ValueError when stratified resampling gets different train and test classes
 - [dapr/dapr-agents #1024](https://github.com/dapr/dapr-agents/pull/1024) — report gen\_ai.provider.name for every chat client
 - [pybamm-team/PyBaMM #6311](https://github.com/pybamm-team/PyBaMM/pull/6311) — reject step temperatures at or below absolute zero
 - [pybamm-team/PyBaMM #6310](https://github.com/pybamm-team/PyBaMM/pull/6310) — read NaN and empty times from IDAKLU Hermite data without crashing
