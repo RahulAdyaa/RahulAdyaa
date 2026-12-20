@@ -101,11 +101,11 @@ On an 8,192-dimensional Heisenberg chain, the swap went from **771 ms to 4.7 ms*
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 40 pull requests, 8 merged, 27 open, 16 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 40 pull requests, 10 merged, 25 open, 16 projects." /></a>
 
 | Project | What I changed | Status |
 | --- | --- | --- |
-| **aeon** | Zero SFA's Nyquist imaginary coefficient so words match with and without numba [#4160](https://github.com/aeon-toolkit/aeon/pull/4160)<br>Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks [#4157](https://github.com/aeon-toolkit/aeon/pull/4157)<br>Isolated the RehabPile test files. [#4158](https://github.com/aeon-toolkit/aeon/pull/4158) · [test](https://github.com/aeon-toolkit/aeon/blob/2c5e135ac0be0f8db5dedbfc92c477f77d5950aa/aeon/datasets/tests/test_rehabpile_loader.py#L98-L112)<br>Stopped training time limits from leaking into later runs. [#4159](https://github.com/aeon-toolkit/aeon/pull/4159) · [test](https://github.com/aeon-toolkit/aeon/blob/bde2d3bc189cde284d4c4a1db6595d90a65892ee/aeon/classification/hybrid/tests/test_hc.py#L145) | 4&nbsp;merged<br>8&nbsp;open |
+| **aeon** | Keep identical shapelets from different channels [#4171](https://github.com/aeon-toolkit/aeon/pull/4171)<br>Prevent overflow in ScaledLogitSeriesTransformer.inverse\_transform [#4169](https://github.com/aeon-toolkit/aeon/pull/4169)<br>Zero SFA's Nyquist imaginary coefficient so words match with and without numba [#4160](https://github.com/aeon-toolkit/aeon/pull/4160)<br>Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks [#4157](https://github.com/aeon-toolkit/aeon/pull/4157) | 6&nbsp;merged<br>6&nbsp;open |
 | **parquet-java** | GH-3289: Test geospatial-stats through the Parquet CLI [#4031](https://github.com/apache/parquet-java/pull/4031) | 1&nbsp;merged |
 | **hls4ml** | Fixed the output shape of PyTorch `einsum` layers. [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) · [test](https://github.com/fastmachinelearning/hls4ml/blob/8fd21151f8a77f590e7ad2c1cb67b67bd09e294a/test/pytest/test_pytorch_api.py#L1095-L1141) | 1&nbsp;merged |
 | **Prometheus Operator** | Kept unsupported flags out of Rocket.Chat alert configs. [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) · [test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) | 1&nbsp;merged<br>3&nbsp;open |
@@ -205,15 +205,15 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>21 Dec</sub> &nbsp; Merged [aeon #4171](https://github.com/aeon-toolkit/aeon/pull/4171)
+- <sub>21 Dec</sub> &nbsp; Merged [aeon #4169](https://github.com/aeon-toolkit/aeon/pull/4169)
 - <sub>20 Dec</sub> &nbsp; Commented on [qutip #3144](https://github.com/qutip/qutip/issues/3144#issuecomment-7884343754)
 - <sub>20 Dec</sub> &nbsp; Commented on [spark-operator #3383](https://github.com/kubeflow/spark-operator/pull/3383#issuecomment-7884335074)
 - <sub>20 Dec</sub> &nbsp; Commented on [mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681#issuecomment-7884324852)
-- <sub>20 Dec</sub> &nbsp; Opened [aeon #4201](https://github.com/aeon-toolkit/aeon/pull/4201)
-- <sub>19 Dec</sub> &nbsp; Opened [dapr-agents #1024](https://github.com/dapr/dapr-agents/pull/1024)
 
-[40 pull requests across 16 projects](activity/README.md) · [8 merged](activity/README.md#merged) · [27 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
+[40 pull requests across 16 projects](activity/README.md) · [10 merged](activity/README.md#merged) · [25 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 150 events](activity/2026-12.md)
+[December 2026 activity · 152 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>

@@ -12,6 +12,8 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Merged
 
+- [aeon-toolkit/aeon #4171](https://github.com/aeon-toolkit/aeon/pull/4171) — Keep identical shapelets from different channels
+- [aeon-toolkit/aeon #4169](https://github.com/aeon-toolkit/aeon/pull/4169) — Prevent overflow in ScaledLogitSeriesTransformer.inverse\_transform
 - [aeon-toolkit/aeon #4160](https://github.com/aeon-toolkit/aeon/pull/4160) — Zero SFA's Nyquist imaginary coefficient so words match with and without numba
 - [aeon-toolkit/aeon #4157](https://github.com/aeon-toolkit/aeon/pull/4157) — Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks
 - [apache/parquet-java #4031](https://github.com/apache/parquet-java/pull/4031) — GH-3289: Test geospatial-stats through the Parquet CLI
@@ -38,9 +40,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 - [qutip/qutip #3170](https://github.com/qutip/qutip/pull/3170) — Keep tensor\_swap sparse with a new data.permute.tensor
 - [prometheus-operator/prometheus-operator #9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102) — support inline TLS ca, cert and key in Alertmanager secret config
 - [prometheus-operator/prometheus-operator #9092](https://github.com/prometheus-operator/prometheus-operator/pull/9092) — support basic\_auth username\_file in Alertmanager secret config
-- [aeon-toolkit/aeon #4171](https://github.com/aeon-toolkit/aeon/pull/4171) — Keep identical shapelets from different channels
 - [aeon-toolkit/aeon #4170](https://github.com/aeon-toolkit/aeon/pull/4170) — Skip empty reductions in reverse\_windowing when stride exceeds window size
-- [aeon-toolkit/aeon #4169](https://github.com/aeon-toolkit/aeon/pull/4169) — Prevent overflow in ScaledLogitSeriesTransformer.inverse\_transform
 - [aeon-toolkit/aeon #4165](https://github.com/aeon-toolkit/aeon/pull/4165) — Keep the medoid of an empty cluster in alternate TimeSeriesKMedoids
 - [aeon-toolkit/aeon #4164](https://github.com/aeon-toolkit/aeon/pull/4164) — Stop SFAFast fit from overwriting its window\_size and feature selection parameters
 - [pybamm-team/PyBaMM #6247](https://github.com/pybamm-team/PyBaMM/pull/6247) — put electrical conductivities in the electrical category
