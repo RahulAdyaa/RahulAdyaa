@@ -101,14 +101,14 @@ On an 8,192-dimensional Heisenberg chain, the swap went from **771 ms to 4.7 ms*
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 40 pull requests, 10 merged, 25 open, 16 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 40 pull requests, 11 merged, 24 open, 16 projects." /></a>
 
 | Project | What I changed | Status |
 | --- | --- | --- |
+| **mne-python** | Fix directive formatting check only looking at start of source [#14681](https://github.com/mne-tools/mne-python/pull/14681) | 1&nbsp;merged |
 | **aeon** | Keep identical shapelets from different channels [#4171](https://github.com/aeon-toolkit/aeon/pull/4171)<br>Prevent overflow in ScaledLogitSeriesTransformer.inverse\_transform [#4169](https://github.com/aeon-toolkit/aeon/pull/4169)<br>Zero SFA's Nyquist imaginary coefficient so words match with and without numba [#4160](https://github.com/aeon-toolkit/aeon/pull/4160)<br>Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks [#4157](https://github.com/aeon-toolkit/aeon/pull/4157) | 6&nbsp;merged<br>6&nbsp;open |
 | **parquet-java** | GH-3289: Test geospatial-stats through the Parquet CLI [#4031](https://github.com/apache/parquet-java/pull/4031) | 1&nbsp;merged |
 | **hls4ml** | Fixed the output shape of PyTorch `einsum` layers. [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) · [test](https://github.com/fastmachinelearning/hls4ml/blob/8fd21151f8a77f590e7ad2c1cb67b67bd09e294a/test/pytest/test_pytorch_api.py#L1095-L1141) | 1&nbsp;merged |
-| **Prometheus Operator** | Kept unsupported flags out of Rocket.Chat alert configs. [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) · [test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) | 1&nbsp;merged<br>3&nbsp;open |
 <!-- upstream:end -->
 
 ## 💡 Patent application
@@ -198,22 +198,22 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[![21 Dec 2025 – 22 Dec 2026. Contributions 431, Active days 70, Current streak 16 days, Longest streak 16 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
+[![21 Dec 2025 – 22 Dec 2026. Contributions 432, Active days 70, Current streak 16 days, Longest streak 16 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>22 Dec</sub> &nbsp; Merged [mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681)
 - <sub>22 Dec</sub> &nbsp; Commented on [aeon #4165](https://github.com/aeon-toolkit/aeon/pull/4165#issuecomment-7935982070)
 - <sub>21 Dec</sub> &nbsp; Merged [aeon #4171](https://github.com/aeon-toolkit/aeon/pull/4171)
 - <sub>21 Dec</sub> &nbsp; Merged [aeon #4169](https://github.com/aeon-toolkit/aeon/pull/4169)
 - <sub>20 Dec</sub> &nbsp; Commented on [qutip #3144](https://github.com/qutip/qutip/issues/3144#issuecomment-7884343754)
-- <sub>20 Dec</sub> &nbsp; Commented on [spark-operator #3383](https://github.com/kubeflow/spark-operator/pull/3383#issuecomment-7884335074)
 
-[40 pull requests across 16 projects](activity/README.md) · [10 merged](activity/README.md#merged) · [25 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
+[40 pull requests across 16 projects](activity/README.md) · [11 merged](activity/README.md#merged) · [24 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 154 events](activity/2026-12.md)
+[December 2026 activity · 155 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>

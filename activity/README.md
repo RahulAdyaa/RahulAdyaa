@@ -12,6 +12,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Merged
 
+- [mne-tools/mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681) — Fix directive formatting check only looking at start of source
 - [aeon-toolkit/aeon #4171](https://github.com/aeon-toolkit/aeon/pull/4171) — Keep identical shapelets from different channels
 - [aeon-toolkit/aeon #4169](https://github.com/aeon-toolkit/aeon/pull/4169) — Prevent overflow in ScaledLogitSeriesTransformer.inverse\_transform
 - [aeon-toolkit/aeon #4160](https://github.com/aeon-toolkit/aeon/pull/4160) — Zero SFA's Nyquist imaginary coefficient so words match with and without numba
@@ -46,7 +47,6 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 - [pybamm-team/PyBaMM #6247](https://github.com/pybamm-team/PyBaMM/pull/6247) — put electrical conductivities in the electrical category
 - [prometheus-operator/prometheus-operator #9089](https://github.com/prometheus-operator/prometheus-operator/pull/9089) — support receiver labels in Alertmanager secret config
 - [pybamm-team/PyBaMM #6232](https://github.com/pybamm-team/PyBaMM/pull/6232) — accept mAh and mV in experiment terminations
-- [mne-tools/mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681) — Fix directive formatting check only looking at start of source
 - [scikit-hep/awkward #4652](https://github.com/scikit-hep/awkward/pull/4652) — keep NumPy number dtypes in ArrayBuilder and ak.from\_iter
 - [mlpack/mlpack #4292](https://github.com/mlpack/mlpack/pull/4292) — Fix categorical CSV loading of blank lines and malformed input
 - [pybamm-team/PyBaMM #6194](https://github.com/pybamm-team/PyBaMM/pull/6194) — end experiment steps on step capacity or energy

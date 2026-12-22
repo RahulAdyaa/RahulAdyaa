@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 138" width="960" height="138" font-family="Arial, sans-serif" fill="white" role="img" text-anchor="middle">
-<title>Upstream contributions. 40 pull requests, 10 merged, 25 open, 16 projects</title>
+<title>Upstream contributions. 40 pull requests, 11 merged, 24 open, 16 projects</title>
 <rect width="960" height="138" rx="18" fill="#102740"/>
 <path stroke="#314963" stroke-width="1.5" d="M240 31V107 M480 31V107 M720 31V107"/>
 <text x="120" y="72" font-size="55" font-weight="bold" fill="#a4d8f7">40</text>
 <text x="120" y="110" font-size="26" fill="#edf3ff">Pull requests</text>
-<text x="360" y="72" font-size="55" font-weight="bold" fill="#a4d8f7">10</text>
+<text x="360" y="72" font-size="55" font-weight="bold" fill="#a4d8f7">11</text>
 <text x="360" y="110" font-size="26" fill="#edf3ff">Merged</text>
-<text x="600" y="72" font-size="55" font-weight="bold" fill="#a4d8f7">25</text>
+<text x="600" y="72" font-size="55" font-weight="bold" fill="#a4d8f7">24</text>
 <text x="600" y="110" font-size="26" fill="#edf3ff">Open</text>
 <text x="840" y="72" font-size="55" font-weight="bold" fill="#a4d8f7">16</text>
 <text x="840" y="110" font-size="26" fill="#edf3ff">Projects</text>
