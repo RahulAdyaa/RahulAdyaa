@@ -205,15 +205,15 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>22 Dec</sub> &nbsp; Commented on [aeon #4165](https://github.com/aeon-toolkit/aeon/pull/4165#issuecomment-7935982070)
 - <sub>21 Dec</sub> &nbsp; Merged [aeon #4171](https://github.com/aeon-toolkit/aeon/pull/4171)
 - <sub>21 Dec</sub> &nbsp; Merged [aeon #4169](https://github.com/aeon-toolkit/aeon/pull/4169)
 - <sub>20 Dec</sub> &nbsp; Commented on [qutip #3144](https://github.com/qutip/qutip/issues/3144#issuecomment-7884343754)
 - <sub>20 Dec</sub> &nbsp; Commented on [spark-operator #3383](https://github.com/kubeflow/spark-operator/pull/3383#issuecomment-7884335074)
-- <sub>20 Dec</sub> &nbsp; Commented on [mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681#issuecomment-7884324852)
 
 [40 pull requests across 16 projects](activity/README.md) · [10 merged](activity/README.md#merged) · [25 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 153 events](activity/2026-12.md)
+[December 2026 activity · 154 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>

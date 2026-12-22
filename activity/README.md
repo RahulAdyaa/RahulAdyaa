@@ -41,7 +41,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 - [prometheus-operator/prometheus-operator #9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102) — support inline TLS ca, cert and key in Alertmanager secret config
 - [prometheus-operator/prometheus-operator #9092](https://github.com/prometheus-operator/prometheus-operator/pull/9092) — support basic\_auth username\_file in Alertmanager secret config
 - [aeon-toolkit/aeon #4170](https://github.com/aeon-toolkit/aeon/pull/4170) — Skip empty reductions in reverse\_windowing when stride exceeds window size
-- [aeon-toolkit/aeon #4165](https://github.com/aeon-toolkit/aeon/pull/4165) — Keep the medoid of an empty cluster in alternate TimeSeriesKMedoids
+- [aeon-toolkit/aeon #4165](https://github.com/aeon-toolkit/aeon/pull/4165) — Move the medoid of an empty cluster to the furthest case in alternate TimeSeriesKMedoids
 - [aeon-toolkit/aeon #4164](https://github.com/aeon-toolkit/aeon/pull/4164) — Stop SFAFast fit from overwriting its window\_size and feature selection parameters
 - [pybamm-team/PyBaMM #6247](https://github.com/pybamm-team/PyBaMM/pull/6247) — put electrical conductivities in the electrical category
 - [prometheus-operator/prometheus-operator #9089](https://github.com/prometheus-operator/prometheus-operator/pull/9089) — support receiver labels in Alertmanager secret config
