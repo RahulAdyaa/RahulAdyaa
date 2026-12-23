@@ -200,7 +200,7 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[![21 Dec 2025 – 23 Dec 2026. Contributions 432, Active days 70, Current streak 16 days, Longest streak 16 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
+[![21 Dec 2025 – 23 Dec 2026. Contributions 433, Active days 71, Current streak 17 days, Longest streak 17 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
