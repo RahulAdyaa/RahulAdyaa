@@ -143,13 +143,15 @@ def render(rows):
         f'alt="My pull requests to other projects. {alt}." /></a>',
     ]
     if projects:
-        lines.extend(["", "| Project | What I changed | Status |", "| --- | --- | --- |"])
+        lines.extend(["", "| Project | What I changed |", "| --- | --- |"])
         for repo, changes in projects[:ROWS]:
             latest = changes[0]["day"].replace(" ", "&nbsp;")
-            status = f"{len(changes)}&nbsp;merged<br><sub>{latest}</sub>"
+            # Keep the status under the name. A third column is cut off on phones.
+            status = f"{len(changes)}&nbsp;merged"
             if open_counts[repo]:
-                status += f"<br>{open_counts[repo]}&nbsp;open"
-            lines.append(f"| **{project_name(repo)}** | {describe(repo, changes)} | {status} |")
+                status += f" · {open_counts[repo]}&nbsp;open"
+            name = f"**{project_name(repo)}**<br><sub>{status}<br>{latest}</sub>"
+            lines.append(f"| {name} | {describe(repo, changes)} |")
     if projects[ROWS:]:
         older = [
             f"{project_name(repo)} " + ", ".join(f"[#{r['number']}]({r['url']})" for r in changes)

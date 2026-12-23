@@ -39,8 +39,8 @@ class HighlightTests(TestCase):
 
     def test_groups_decisions_by_repository(self):
         text, _ = render([row(1), row(2), row(3, "Open"), row(4, "Closed")])
-        self.assertEqual(text.count("| **sample** |"), 1)
-        self.assertIn("2&nbsp;merged<br><sub>2&nbsp;Dec&nbsp;2026</sub><br>1&nbsp;open", text)
+        self.assertEqual(text.count("| **sample**"), 1)
+        self.assertIn("<sub>2&nbsp;merged · 1&nbsp;open<br>2&nbsp;Dec&nbsp;2026</sub>", text)
         self.assertIn("Change 1", text)
         self.assertIn("Change 2", text)
         self.assertNotIn("Change 4", text)
