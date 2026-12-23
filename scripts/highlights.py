@@ -2,6 +2,18 @@
 
 from collections import Counter, defaultdict
 
+USER = "RahulAdyaa"
+ROWS = 8  # Full table rows. Older projects move to the line below the table.
+CHANGES = 4  # Pull requests spelled out in each row.
+NAMED = 6  # Projects named in the introduction.
+
+# Display names. A project missing here uses its repository name.
+NAMES = {
+    "mne-tools/mne-python": "MNE-Python",
+    "prometheus-operator/prometheus-operator": "Prometheus Operator",
+    "qutip/qutip": "QuTiP",
+}
+
 # Notes on individual fixes. Counts, statuses and ordering always come from GitHub.
 NOTES = {
     "fastmachinelearning/hls4ml/pull/1663": (
@@ -55,35 +67,65 @@ def numbers(rows):
     return alt, "\n".join(svg + ["</svg>", ""])
 
 
+def project_name(repo):
+    return NAMES.get(repo, repo.split("/")[1])
+
+
+def merged_projects(rows):
+    # Latest merge first, both across projects and within each one.
+    projects = defaultdict(list)
+    for row in sorted(rows, key=lambda r: r["date"], reverse=True):
+        if row["state"] == "Merged":
+            projects[row["repo"]].append(row)
+    return projects
+
+
+def contributes_to(rows):
+    """Name the projects that merged my work, most merged first."""
+    projects = sorted(merged_projects(rows).items(), key=lambda p: -len(p[1]))
+    links = [f"[{project_name(repo)}]({changes[0]['url']})" for repo, changes in projects]
+    if len(links) > NAMED:
+        shown = NAMED - 1
+        links[shown:] = [f"[{len(links) - shown} more](#-open-source)"]
+    return " and ".join(filter(None, [", ".join(links[:-1]), *links[-1:]]))
+
+
+def describe(repo, changes):
+    lines = []
+    for row in changes[:CHANGES]:
+        link = f"[#{row['number']}]({row['url']})"
+        note = NOTES.get(row["url"].removeprefix("https://github.com/"))
+        text = row["title"]
+        if note:
+            text = note[0]
+            link += f" · [test](https://github.com/{repo}/blob/{note[1]})"
+        lines.append(f"{text} {link}")
+    if len(changes) > CHANGES:
+        search = f"https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}"
+        lines.append(f"[{len(changes) - CHANGES} more merged]({search})")
+    return "<br>".join(lines)
+
+
 def render(rows):
     alt, graphic = numbers(rows)
-    merged = sorted((r for r in rows if r["state"] == "Merged"), key=lambda r: r["date"], reverse=True)
+    projects = list(merged_projects(rows).items())
     open_counts = Counter(row["repo"] for row in rows if row["state"] in {"Open", "Draft"})
     lines = [
         '<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" '
         f'alt="My pull requests to other projects. {alt}." /></a>',
     ]
-    if merged:
-        by_project = defaultdict(list)
-        for row in merged:
-            by_project[row["repo"]].append(row)
+    if projects:
         lines.extend(["", "| Project | What I changed | Status |", "| --- | --- | --- |"])
-        for repo, changes in list(by_project.items())[:4]:
-            name = {
-                "qutip/qutip": "QuTiP",
-                "prometheus-operator/prometheus-operator": "Prometheus Operator",
-            }.get(repo, repo.split("/")[1])
-            descriptions = []
-            for row in changes[:4]:
-                link = f"[#{row['number']}]({row['url']})"
-                note = NOTES.get(row["url"].removeprefix("https://github.com/"))
-                text = row["title"]
-                if note:
-                    text = note[0]
-                    link += f" · [test](https://github.com/{repo}/blob/{note[1]})"
-                descriptions.append(f"{text} {link}")
-            status = f"{len(changes)}&nbsp;merged"
+        for repo, changes in projects[:ROWS]:
+            latest = changes[0]["day"].replace(" ", "&nbsp;")
+            status = f"{len(changes)}&nbsp;merged<br><sub>{latest}</sub>"
             if open_counts[repo]:
                 status += f"<br>{open_counts[repo]}&nbsp;open"
-            lines.append(f"| **{name}** | {'<br>'.join(descriptions)} | {status} |")
+            lines.append(f"| **{project_name(repo)}** | {describe(repo, changes)} | {status} |")
+    if projects[ROWS:]:
+        older = [
+            f"{project_name(repo)} " + ", ".join(f"[#{r['number']}]({r['url']})" for r in changes)
+            for repo, changes in projects[ROWS:]
+        ]
+        lines.extend(["", "Also merged in " + " · ".join(older)])
     return "\n".join(lines), graphic

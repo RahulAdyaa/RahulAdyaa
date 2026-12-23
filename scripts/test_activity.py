@@ -117,18 +117,26 @@ class ActivityTests(unittest.TestCase):
             root = Path(d)
             readme = root / "README.md"
             readme.write_text(
-                f"mine\n<!-- upstream:start -->\n<!-- upstream:end -->\n{a.START}\n{a.END}\nkeep me"
+                f"mine, on {a.MERGED_START}old{a.MERGED_END}.\n<!-- upstream:start -->\n<!-- upstream:end -->\n{a.START}\n{a.END}\nkeep me"
             )
             e = event("PushEvent", head="f" * 40)
             a.update(root, [e, e], {URL: pr()})
             files = {p: p.read_text() for p in root.rglob("*") if p.is_file()}
             self.assertTrue(files[readme].startswith("mine"))
             self.assertTrue(files[readme].endswith("keep me"))
+            self.assertIn(f"mine, on {a.MERGED_START}old{a.MERGED_END}.", files[readme])
             log = files[root / "activity/2026-12.md"]
             self.assertIn("1 December", log)
             self.assertEqual(log.count("Pushed"), 1)
             a.update(root, [], {URL: pr()})
             self.assertEqual(files, {p: p.read_text() for p in root.rglob("*") if p.is_file()})
+            a.update(root, [], {URL: pr(state="merged")})
+            self.assertIn(f"mine, on {a.MERGED_START}[lib]({URL}){a.MERGED_END}.", readme.read_text())
+            self.assertIn("1&nbsp;Dec&nbsp;2026", readme.read_text())
+            plain = readme.read_text().replace(a.MERGED_START, "").replace(a.MERGED_END, "")
+            readme.write_text(plain)
+            a.update(root, [], {URL: pr(state="merged")})
+            self.assertEqual(readme.read_text(), plain)
 
     @patch("activity.pages")
     def test_incomplete_search_never_replaces_data(self, pages):

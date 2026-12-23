@@ -19,6 +19,10 @@ PROFILE = f"{USER}/{USER}".lower()
 IST = timezone(timedelta(hours=5, minutes=30))
 START = "<!-- activity:start -->"
 END = "<!-- activity:end -->"
+# These two sit inside a sentence. A comment at the start of a line would turn
+# the rest of that line into raw HTML, so keep text before the first marker.
+MERGED_START = "<!-- merged:start -->"
+MERGED_END = "<!-- merged:end -->"
 REPO = r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+"
 
 
@@ -268,10 +272,10 @@ def summary(entries, prs):
     return "\n".join(lines)
 
 
-def profile(source, block, start=START, end=END):
+def profile(source, block, start=START, end=END, gap="\n"):
     if source.count(start) != 1 or source.count(end) != 1 or source.index(start) > source.index(end):
         raise ValueError("Missing, duplicate or misplaced README markers")
-    return source.partition(start)[0] + start + "\n" + block + "\n" + end + source.partition(end)[2]
+    return source.partition(start)[0] + start + gap + block + gap + end + source.partition(end)[2]
 
 
 def archived(path):
@@ -357,6 +361,7 @@ def update(root, events, prs):
             "url": pr["html_url"],
             "state": pr_state(pr),
             "date": pr["closed_at"] or pr["created_at"],
+            "day": when(pr["closed_at"] or pr["created_at"]).strftime("%d %b %Y").lstrip("0"),
             "number": pr["number"],
             "title": clean(pr["title"]),
         }
@@ -365,6 +370,10 @@ def update(root, events, prs):
     spotlight, numbers = highlights.render(rows)
     source = profile(readme.read_text(), summary(ordered, prs))
     source = profile(source, spotlight, "<!-- upstream:start -->", "<!-- upstream:end -->")
+    # Rewording the introduction may remove its markers. Don't stop other updates.
+    projects = highlights.contributes_to(rows)
+    if projects and (MERGED_START in source or MERGED_END in source):
+        source = profile(source, projects, MERGED_START, MERGED_END, gap="")
     output = {
         readme: source,
         directory / "upstream.svg": numbers,
