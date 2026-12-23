@@ -14,8 +14,35 @@ NAMES = {
     "qutip/qutip": "QuTiP",
 }
 
-# Notes on individual fixes. Counts, statuses and ordering always come from GitHub.
+# Plain-language notes on individual changes, with a link to the test where there is
+# one. A change without a note shows its pull request title. Counts, statuses and
+# ordering always come from GitHub.
 NOTES = {
+    "mne-tools/mne-python/pull/14681": (
+        "Made the docs check catch mistyped directives anywhere in a file, not only at the start.",
+        None,
+    ),
+    "aeon-toolkit/aeon/pull/4171": (
+        "Kept matching patterns from different channels instead of dropping them as duplicates.",
+        None,
+    ),
+    "aeon-toolkit/aeon/pull/4169": (
+        "Stopped large values from becoming `nan` when a scaled logit transform is reversed.",
+        None,
+    ),
+    "aeon-toolkit/aeon/pull/4160": (
+        "Made the SFA transform give the same output with and without Numba.",
+        None,
+    ),
+    "aeon-toolkit/aeon/pull/4157": (
+        "Removed rounding noise that made two classifiers irreproducible, "
+        "and turned their result checks back on.",
+        None,
+    ),
+    "apache/parquet-java/pull/4031": (
+        "Added tests that run `geospatial-stats` through the Parquet command line.",
+        None,
+    ),
     "fastmachinelearning/hls4ml/pull/1663": (
         "Fixed the output shape of PyTorch `einsum` layers.",
         "8fd21151f8a77f590e7ad2c1cb67b67bd09e294a/test/pytest/test_pytorch_api.py#L1095-L1141",
@@ -98,7 +125,8 @@ def describe(repo, changes):
         text = row["title"]
         if note:
             text = note[0]
-            link += f" · [test](https://github.com/{repo}/blob/{note[1]})"
+            if note[1]:
+                link += f" · [test](https://github.com/{repo}/blob/{note[1]})"
         lines.append(f"{text} {link}")
     if len(changes) > CHANGES:
         search = f"https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}"

@@ -75,6 +75,9 @@ class ActivityTests(unittest.TestCase):
         for raw in ("<img>", "[click]", "don't publish", "\n"):
             self.assertNotIn(raw, record.title)
 
+    def test_ticket_prefix_is_removed_from_titles(self):
+        self.assertEqual(a.clean("GH-3289: Test the CLI"), "Test the CLI")
+
     def test_review(self):
         e = event("PullRequestReviewEvent", pull_request={"number": 7}, review={"id": 123})
         self.assertEqual(a.event_entry(e, {}).url, URL + "#pullrequestreview-123")

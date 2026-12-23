@@ -24,13 +24,28 @@ I can usually remember what a document says long after I’ve forgotten its file
 
 At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-application). I contribute to <!-- merged:start -->[aeon](https://github.com/aeon-toolkit/aeon/pull/4171), [MNE-Python](https://github.com/mne-tools/mne-python/pull/14681), [parquet-java](https://github.com/apache/parquet-java/pull/4031), [hls4ml](https://github.com/fastmachinelearning/hls4ml/pull/1663), [Prometheus Operator](https://github.com/prometheus-operator/prometheus-operator/pull/9081) and [QuTiP](https://github.com/qutip/qutip/pull/3138)<!-- merged:end -->.
 
+## 🌍 Open source
+
+<!-- upstream:start -->
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 40 pull requests, 11 merged, 24 open, 16 projects." /></a>
+
+| Project | What I changed | Status |
+| --- | --- | --- |
+| **MNE-Python** | Made the docs check catch mistyped directives anywhere in a file, not only at the start. [#14681](https://github.com/mne-tools/mne-python/pull/14681) | 1&nbsp;merged<br><sub>22&nbsp;Dec&nbsp;2026</sub> |
+| **aeon** | Kept matching patterns from different channels instead of dropping them as duplicates. [#4171](https://github.com/aeon-toolkit/aeon/pull/4171)<br>Stopped large values from becoming `nan` when a scaled logit transform is reversed. [#4169](https://github.com/aeon-toolkit/aeon/pull/4169)<br>Made the SFA transform give the same output with and without Numba. [#4160](https://github.com/aeon-toolkit/aeon/pull/4160)<br>Removed rounding noise that made two classifiers irreproducible, and turned their result checks back on. [#4157](https://github.com/aeon-toolkit/aeon/pull/4157)<br>[2 more merged](https://github.com/aeon-toolkit/aeon/pulls?q=is%3Apr+is%3Amerged+author%3ARahulAdyaa) | 6&nbsp;merged<br><sub>21&nbsp;Dec&nbsp;2026</sub><br>6&nbsp;open |
+| **parquet-java** | Added tests that run `geospatial-stats` through the Parquet command line. [#4031](https://github.com/apache/parquet-java/pull/4031) | 1&nbsp;merged<br><sub>16&nbsp;Dec&nbsp;2026</sub> |
+| **hls4ml** | Fixed the output shape of PyTorch `einsum` layers. [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) · [test](https://github.com/fastmachinelearning/hls4ml/blob/8fd21151f8a77f590e7ad2c1cb67b67bd09e294a/test/pytest/test_pytorch_api.py#L1095-L1141) | 1&nbsp;merged<br><sub>15&nbsp;Dec&nbsp;2026</sub> |
+| **Prometheus Operator** | Kept unsupported flags out of Rocket.Chat alert configs. [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) · [test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) | 1&nbsp;merged<br><sub>14&nbsp;Dec&nbsp;2026</sub><br>3&nbsp;open |
+| **QuTiP** | Fixed an MPI startup crash after importing `loky`. [#3138](https://github.com/qutip/qutip/pull/3138) · [test](https://github.com/qutip/qutip/blob/d9f94e80021cd5f2469e2eff6c6de30354c99ada/tests/solver/test_parallel.py#L227-L254) | 1&nbsp;merged<br><sub>11&nbsp;Dec&nbsp;2026</sub><br>2&nbsp;open |
+<!-- upstream:end -->
+
 ## 🔎 A few numbers
 
 <table>
 <tr>
 <td width="33%" align="center" valign="top"><h3>119 / 121</h3><sub>HomeAtlas queries with a relevant result in the top five</sub></td>
 <td width="34%" align="center" valign="top"><h3>3,899</h3><sub>Punjabi news articles in the sentiment analysis dataset</sub></td>
-<td width="33%" align="center" valign="top"><h3>771 → 4.7 ms</h3><sub>Time to swap two qubits in one QuTiP benchmark</sub></td>
+<td width="33%" align="center" valign="top"><h3>771 → 4.7 ms</h3><sub>Time to swap two qubits in one benchmark of my <a href="https://github.com/qutip/qutip/pull/3170">proposed QuTiP change</a></sub></td>
 </tr>
 </table>
 
@@ -97,21 +112,6 @@ In [QuTiP #3170](https://github.com/qutip/qutip/pull/3170), I wanted to swap two
 On an 8,192-dimensional Heisenberg chain, the swap went from **771 ms to 4.7 ms** (best of five runs). On a fully populated 1,024 × 1,024 matrix in the same sparse format, sorting the entries pushed one swap from **19 ms to 41 ms**. [Benchmark and code](https://github.com/qutip/qutip/pull/3170)
 
 </details>
-
-## 🌍 Open source
-
-<!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 40 pull requests, 11 merged, 24 open, 16 projects." /></a>
-
-| Project | What I changed | Status |
-| --- | --- | --- |
-| **MNE-Python** | Fix directive formatting check only looking at start of source [#14681](https://github.com/mne-tools/mne-python/pull/14681) | 1&nbsp;merged<br><sub>22&nbsp;Dec&nbsp;2026</sub> |
-| **aeon** | Keep identical shapelets from different channels [#4171](https://github.com/aeon-toolkit/aeon/pull/4171)<br>Prevent overflow in ScaledLogitSeriesTransformer.inverse\_transform [#4169](https://github.com/aeon-toolkit/aeon/pull/4169)<br>Zero SFA's Nyquist imaginary coefficient so words match with and without numba [#4160](https://github.com/aeon-toolkit/aeon/pull/4160)<br>Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks [#4157](https://github.com/aeon-toolkit/aeon/pull/4157)<br>[2 more merged](https://github.com/aeon-toolkit/aeon/pulls?q=is%3Apr+is%3Amerged+author%3ARahulAdyaa) | 6&nbsp;merged<br><sub>21&nbsp;Dec&nbsp;2026</sub><br>6&nbsp;open |
-| **parquet-java** | GH-3289: Test geospatial-stats through the Parquet CLI [#4031](https://github.com/apache/parquet-java/pull/4031) | 1&nbsp;merged<br><sub>16&nbsp;Dec&nbsp;2026</sub> |
-| **hls4ml** | Fixed the output shape of PyTorch `einsum` layers. [#1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) · [test](https://github.com/fastmachinelearning/hls4ml/blob/8fd21151f8a77f590e7ad2c1cb67b67bd09e294a/test/pytest/test_pytorch_api.py#L1095-L1141) | 1&nbsp;merged<br><sub>15&nbsp;Dec&nbsp;2026</sub> |
-| **Prometheus Operator** | Kept unsupported flags out of Rocket.Chat alert configs. [#9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) · [test](https://github.com/prometheus-operator/prometheus-operator/blob/a6f982ebd379d54ce99c968153b823a2c7c2c794/pkg/alertmanager/amcfg_test.go#L5600-L5618) | 1&nbsp;merged<br><sub>14&nbsp;Dec&nbsp;2026</sub><br>3&nbsp;open |
-| **QuTiP** | Fixed an MPI startup crash after importing `loky`. [#3138](https://github.com/qutip/qutip/pull/3138) · [test](https://github.com/qutip/qutip/blob/d9f94e80021cd5f2469e2eff6c6de30354c99ada/tests/solver/test_parallel.py#L227-L254) | 1&nbsp;merged<br><sub>11&nbsp;Dec&nbsp;2026</sub><br>2&nbsp;open |
-<!-- upstream:end -->
 
 ## 💡 Patent application
 

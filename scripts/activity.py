@@ -71,7 +71,7 @@ def public_prs():
 def clean(text):
     # PR and issue titles are user input. Don't render mentions, images, HTML or links.
     text = " ".join(text.split())
-    text = re.sub(r"^(?:\[(?:BUG|DOC|MNT|ENH)\]|(?:fix|feat|docs|test)(?:\([^)]*\))?:)\s*", "", text)
+    text = re.sub(r"^(?:\[(?:BUG|DOC|MNT|ENH)\]|(?:fix|feat|docs|test)(?:\([^)]*\))?:|GH-\d+:)\s*", "", text)
     text = text[:107].rstrip() + "…" if len(text) > 110 else text
     return re.sub(r"([\\`*_~\[\]|])", r"\\\1", escape(text, quote=False)).replace("@", "&#64;")
 

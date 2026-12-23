@@ -79,3 +79,11 @@ class HighlightTests(TestCase):
         )
         text = contributes_to([row(n, repo=f"org/lib{n}") for n in range(1, 10)])
         self.assertTrue(text.endswith("[lib5](https://github.com/org/lib5/pull/5) and [4 more](#-open-source)"))
+
+    def test_note_replaces_title_and_test_link_is_optional(self):
+        text, _ = render([row(4031, repo="apache/parquet-java"), row(3138, repo="qutip/qutip")])
+        self.assertNotIn("Change 4031", text)
+        parquet = next(line for line in text.splitlines() if "parquet-java**" in line)
+        self.assertNotIn("[test]", parquet)
+        self.assertNotIn("None", text)
+        self.assertEqual(text.count("[test]"), 1)

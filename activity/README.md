@@ -17,7 +17,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 - [aeon-toolkit/aeon #4169](https://github.com/aeon-toolkit/aeon/pull/4169) — Prevent overflow in ScaledLogitSeriesTransformer.inverse\_transform
 - [aeon-toolkit/aeon #4160](https://github.com/aeon-toolkit/aeon/pull/4160) — Zero SFA's Nyquist imaginary coefficient so words match with and without numba
 - [aeon-toolkit/aeon #4157](https://github.com/aeon-toolkit/aeon/pull/4157) — Zero TDE's Nyquist imaginary coefficient and re-enable HC2/TDE expected results checks
-- [apache/parquet-java #4031](https://github.com/apache/parquet-java/pull/4031) — GH-3289: Test geospatial-stats through the Parquet CLI
+- [apache/parquet-java #4031](https://github.com/apache/parquet-java/pull/4031) — Test geospatial-stats through the Parquet CLI
 - [fastmachinelearning/hls4ml #1663](https://github.com/fastmachinelearning/hls4ml/pull/1663) — Fix the PyTorch einsum output shape and drop its batch axis
 - [prometheus-operator/prometheus-operator #9081](https://github.com/prometheus-operator/prometheus-operator/pull/9081) — don't emit unset Rocket.Chat action flags
 - [aeon-toolkit/aeon #4158](https://github.com/aeon-toolkit/aeon/pull/4158) — Isolate the RehabPile metadata test with tmp\_path
