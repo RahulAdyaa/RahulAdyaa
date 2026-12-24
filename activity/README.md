@@ -26,6 +26,8 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Open
 
+- [open-telemetry/opentelemetry-python-genai #1381](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1381) — map LiteLLM provider prefixes to semconv provider names
+- [open-telemetry/opentelemetry-python-genai #1380](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1380) — map Portkey's azure-ai and moonshot provider slugs to semconv names
 - [aeon-toolkit/aeon #4201](https://github.com/aeon-toolkit/aeon/pull/4201) — Raise a ValueError when stratified resampling gets different train and test classes
 - [dapr/dapr-agents #1024](https://github.com/dapr/dapr-agents/pull/1024) — report gen\_ai.provider.name for every chat client
 - [pybamm-team/PyBaMM #6311](https://github.com/pybamm-team/PyBaMM/pull/6311) — reject step temperatures at or below absolute zero
