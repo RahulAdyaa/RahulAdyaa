@@ -26,6 +26,9 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Open
 
+- [pybamm-team/PyBaMM #6339](https://github.com/pybamm-team/PyBaMM/pull/6339) — raise a clear error plotting summary variables of a non-experiment solution
+- [pybamm-team/PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338) — raise a clear error for QuickPlot with no output variables
+- [pybamm-team/PyBaMM #6337](https://github.com/pybamm-team/PyBaMM/pull/6337) — reject an experiment with no steps or an empty cycle
 - [open-telemetry/opentelemetry-python-genai #1381](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1381) — map LiteLLM provider prefixes to semconv provider names
 - [open-telemetry/opentelemetry-python-genai #1380](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1380) — map Portkey's azure-ai and moonshot provider slugs to semconv names
 - [aeon-toolkit/aeon #4201](https://github.com/aeon-toolkit/aeon/pull/4201) — Raise a ValueError when stratified resampling gets different train and test classes

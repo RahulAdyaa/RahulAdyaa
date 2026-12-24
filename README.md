@@ -27,7 +27,7 @@ At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 42 pull requests, 11 merged, 26 open, 17 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 45 pull requests, 11 merged, 29 open, 17 projects." /></a>
 
 | Project | What I changed |
 | --- | --- |
@@ -207,15 +207,15 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>25 Dec</sub> &nbsp; Opened [PyBaMM #6339](https://github.com/pybamm-team/PyBaMM/pull/6339)
+- <sub>25 Dec</sub> &nbsp; Opened [PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338)
+- <sub>25 Dec</sub> &nbsp; Opened [PyBaMM #6337](https://github.com/pybamm-team/PyBaMM/pull/6337)
 - <sub>24 Dec</sub> &nbsp; Opened [opentelemetry-python-genai #1381](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1381)
 - <sub>24 Dec</sub> &nbsp; Opened [opentelemetry-python-genai #1380](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1380)
-- <sub>22 Dec</sub> &nbsp; Merged [mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681)
-- <sub>22 Dec</sub> &nbsp; Commented on [aeon #4165](https://github.com/aeon-toolkit/aeon/pull/4165#issuecomment-7935982070)
-- <sub>21 Dec</sub> &nbsp; Merged [aeon #4171](https://github.com/aeon-toolkit/aeon/pull/4171)
 
-[42 pull requests across 17 projects](activity/README.md) · [11 merged](activity/README.md#merged) · [26 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
+[45 pull requests across 17 projects](activity/README.md) · [11 merged](activity/README.md#merged) · [29 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 160 events](activity/2026-12.md)
+[December 2026 activity · 163 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
