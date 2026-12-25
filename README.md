@@ -207,15 +207,15 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>25 Dec</sub> &nbsp; Commented on [prometheus-operator #9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102#issuecomment-8057847399)
 - <sub>25 Dec</sub> &nbsp; Commented on [prometheus-operator #9092](https://github.com/prometheus-operator/prometheus-operator/pull/9092#issuecomment-8057834485)
 - <sub>25 Dec</sub> &nbsp; Pushed to [PyBaMM 97804ab](https://github.com/RahulAdyaa/PyBaMM/compare/e990a32a247f7e032373e36c47e151347f28729c...97804ab6818ea31e4ebf27cb63d6714bacb69a32)
 - <sub>25 Dec</sub> &nbsp; Opened [PyBaMM #6339](https://github.com/pybamm-team/PyBaMM/pull/6339)
 - <sub>25 Dec</sub> &nbsp; Opened [PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338)
-- <sub>25 Dec</sub> &nbsp; Opened [PyBaMM #6337](https://github.com/pybamm-team/PyBaMM/pull/6337)
 
 [45 pull requests across 17 projects](activity/README.md) · [11 merged](activity/README.md#merged) · [29 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 166 events](activity/2026-12.md)
+[December 2026 activity · 167 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
