@@ -40,7 +40,6 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 - [aeon-toolkit/aeon #4191](https://github.com/aeon-toolkit/aeon/pull/4191) — Validate label and prediction lengths in anomaly detection metrics
 - [aeon-toolkit/aeon #4190](https://github.com/aeon-toolkit/aeon/pull/4190) — Preserve float32 output in AutoCorrelationSeriesTransformer
 - [pybamm-team/PyBaMM #6275](https://github.com/pybamm-team/PyBaMM/pull/6275) — reject x-lumped thermal with 3D current collectors
-- [pybamm-team/PyBaMM #6274](https://github.com/pybamm-team/PyBaMM/pull/6274) — read a time integral in an expression when its integrand is 0-d
 - [scikit-learn-contrib/MAPIE #1070](https://github.com/scikit-learn-contrib/MAPIE/pull/1070) — Accept the maximum feasible split conformal confidence level
 - [kubeflow/spark-operator #3383](https://github.com/kubeflow/spark-operator/pull/3383) — keep the server service selecting the pod after sparkVersion changes
 - [qutip/qutip #3170](https://github.com/qutip/qutip/pull/3170) — Keep tensor\_swap sparse with a new data.permute.tensor
@@ -58,6 +57,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Closed without merging
 
+- [pybamm-team/PyBaMM #6274](https://github.com/pybamm-team/PyBaMM/pull/6274) — read a time integral in an expression when its integrand is 0-d
 - [pvlib/pvlib-python #2986](https://github.com/pvlib/pvlib-python/pull/2986) — Add REST2 clear-sky model
 - [xerj-org/xerj #3960](https://github.com/xerj-org/xerj/pull/3960) — honor byte and timeout limits for memory-only hooks
 - [xerj-org/xerj #3962](https://github.com/xerj-org/xerj/pull/3962) — cla: add RahulAdyaa to .contributors

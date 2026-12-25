@@ -27,7 +27,7 @@ At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 45 pull requests, 11 merged, 29 open, 17 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 45 pull requests, 11 merged, 28 open, 17 projects." /></a>
 
 | Project | What I changed |
 | --- | --- |
@@ -200,22 +200,22 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[![21 Dec 2025 – 25 Dec 2026. Contributions 478, Active days 73, Current streak 19 days, Longest streak 19 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
+[![21 Dec 2025 – 25 Dec 2026. Contributions 479, Active days 73, Current streak 19 days, Longest streak 19 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>25 Dec</sub> &nbsp; Opened [moabb #1468](https://github.com/NeuroTechX/moabb/issues/1468)
+- <sub>25 Dec</sub> &nbsp; Closed [PyBaMM #6274](https://github.com/pybamm-team/PyBaMM/pull/6274)
 - <sub>25 Dec</sub> &nbsp; Commented on [prometheus-operator #9102](https://github.com/prometheus-operator/prometheus-operator/pull/9102#issuecomment-8057847399)
 - <sub>25 Dec</sub> &nbsp; Commented on [prometheus-operator #9092](https://github.com/prometheus-operator/prometheus-operator/pull/9092#issuecomment-8057834485)
 - <sub>25 Dec</sub> &nbsp; Pushed to [PyBaMM 97804ab](https://github.com/RahulAdyaa/PyBaMM/compare/e990a32a247f7e032373e36c47e151347f28729c...97804ab6818ea31e4ebf27cb63d6714bacb69a32)
-- <sub>25 Dec</sub> &nbsp; Opened [PyBaMM #6339](https://github.com/pybamm-team/PyBaMM/pull/6339)
-- <sub>25 Dec</sub> &nbsp; Opened [PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338)
 
-[45 pull requests across 17 projects](activity/README.md) · [11 merged](activity/README.md#merged) · [29 open](activity/README.md#open) · [5 closed](activity/README.md#closed-without-merging)
+[45 pull requests across 17 projects](activity/README.md) · [11 merged](activity/README.md#merged) · [28 open](activity/README.md#open) · [6 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 167 events](activity/2026-12.md)
+[December 2026 activity · 170 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
