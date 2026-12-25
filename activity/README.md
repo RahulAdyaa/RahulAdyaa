@@ -26,6 +26,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Open
 
+- [cloudspannerecosystem/spannercg #70](https://github.com/cloudspannerecosystem/spannercg/pull/70) — warn when install --yes leaves spannercg off PATH (#41)
 - [pybamm-team/PyBaMM #6339](https://github.com/pybamm-team/PyBaMM/pull/6339) — raise a clear error plotting summary variables of a non-experiment solution
 - [pybamm-team/PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338) — raise a clear error for QuickPlot with no output variables
 - [pybamm-team/PyBaMM #6337](https://github.com/pybamm-team/PyBaMM/pull/6337) — reject an experiment with no steps or an empty cycle
