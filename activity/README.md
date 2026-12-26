@@ -26,6 +26,9 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Open
 
+- [mlpack/mlpack #4311](https://github.com/mlpack/mlpack/pull/4311) — Fix SilhouetteScore for duplicate points and a single cluster
+- [mlpack/mlpack #4310](https://github.com/mlpack/mlpack/pull/4310) — Avoid global RNG and clean up gzip temp files
+- [mlpack/mlpack #4309](https://github.com/mlpack/mlpack/pull/4309) — Fix data race when computing the mean in MeanImputation with OpenMP
 - [cloudspannerecosystem/spannercg #70](https://github.com/cloudspannerecosystem/spannercg/pull/70) — warn when install --yes leaves spannercg off PATH (#41)
 - [pybamm-team/PyBaMM #6339](https://github.com/pybamm-team/PyBaMM/pull/6339) — raise a clear error plotting summary variables of a non-experiment solution
 - [pybamm-team/PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338) — raise a clear error for QuickPlot with no output variables
