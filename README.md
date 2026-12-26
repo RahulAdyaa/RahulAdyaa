@@ -27,7 +27,7 @@ At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 49 pull requests, 11 merged, 32 open, 18 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 49 pull requests, 11 merged, 29 open, 18 projects." /></a>
 
 | Project | What I changed |
 | --- | --- |
@@ -207,15 +207,15 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
-- <sub>26 Dec</sub> &nbsp; Opened [mlpack #4311](https://github.com/mlpack/mlpack/pull/4311)
-- <sub>26 Dec</sub> &nbsp; Opened [mlpack #4310](https://github.com/mlpack/mlpack/pull/4310)
-- <sub>26 Dec</sub> &nbsp; Opened [mlpack #4309](https://github.com/mlpack/mlpack/pull/4309)
+- <sub>26 Dec</sub> &nbsp; Closed [mlpack #4309](https://github.com/mlpack/mlpack/pull/4309)
+- <sub>26 Dec</sub> &nbsp; Closed [mlpack #4311](https://github.com/mlpack/mlpack/pull/4311)
+- <sub>26 Dec</sub> &nbsp; Closed [mlpack #4310](https://github.com/mlpack/mlpack/pull/4310)
 - <sub>26 Dec</sub> &nbsp; Reviewed [PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338#pullrequestreview-6514073300)
 - <sub>25 Dec</sub> &nbsp; Opened [spannercg #70](https://github.com/cloudspannerecosystem/spannercg/pull/70)
 
-[49 pull requests across 18 projects](activity/README.md) · [11 merged](activity/README.md#merged) · [32 open](activity/README.md#open) · [6 closed](activity/README.md#closed-without-merging)
+[49 pull requests across 18 projects](activity/README.md) · [11 merged](activity/README.md#merged) · [29 open](activity/README.md#open) · [9 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 181 events](activity/2026-12.md)
+[December 2026 activity · 184 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
