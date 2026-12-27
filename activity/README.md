@@ -12,6 +12,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Merged
 
+- [scikit-learn-contrib/MAPIE #1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078) — Fix the latest Python canary build of sparsediffpy
 - [mne-tools/mne-python #14681](https://github.com/mne-tools/mne-python/pull/14681) — Fix directive formatting check only looking at start of source
 - [aeon-toolkit/aeon #4171](https://github.com/aeon-toolkit/aeon/pull/4171) — Keep identical shapelets from different channels
 - [aeon-toolkit/aeon #4169](https://github.com/aeon-toolkit/aeon/pull/4169) — Prevent overflow in ScaledLogitSeriesTransformer.inverse\_transform
@@ -36,7 +37,6 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 - [dapr/dapr-agents #1024](https://github.com/dapr/dapr-agents/pull/1024) — report gen\_ai.provider.name for every chat client
 - [pybamm-team/PyBaMM #6311](https://github.com/pybamm-team/PyBaMM/pull/6311) — reject step temperatures at or below absolute zero
 - [pybamm-team/PyBaMM #6310](https://github.com/pybamm-team/PyBaMM/pull/6310) — read NaN and empty times from IDAKLU Hermite data without crashing
-- [scikit-learn-contrib/MAPIE #1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078) — Fix the latest Python canary build of sparsediffpy
 - [qutip/qutip #3186](https://github.com/qutip/qutip/pull/3186) — Clear stale output from EnhancedTextProgressBar
 - [aeon-toolkit/aeon #4191](https://github.com/aeon-toolkit/aeon/pull/4191) — Validate label and prediction lengths in anomaly detection metrics
 - [aeon-toolkit/aeon #4190](https://github.com/aeon-toolkit/aeon/pull/4190) — Preserve float32 output in AutoCorrelationSeriesTransformer

@@ -22,15 +22,16 @@ I’m **Rahul Adya**, a 2026 graduate of **Thapar Institute of Engineering and T
 
 I can usually remember what a document says long after I’ve forgotten its filename. That’s why I built [HomeAtlas](https://github.com/RahulAdyaa/HomeAtlas). I also train models to recognise sentiment in Punjabi news.
 
-At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-application). I contribute to <!-- merged:start -->[aeon](https://github.com/aeon-toolkit/aeon/pull/4171), [MNE-Python](https://github.com/mne-tools/mne-python/pull/14681), [parquet-java](https://github.com/apache/parquet-java/pull/4031), [hls4ml](https://github.com/fastmachinelearning/hls4ml/pull/1663), [Prometheus Operator](https://github.com/prometheus-operator/prometheus-operator/pull/9081) and [QuTiP](https://github.com/qutip/qutip/pull/3138)<!-- merged:end -->.
+At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-application). I contribute to <!-- merged:start -->[aeon](https://github.com/aeon-toolkit/aeon/pull/4171), [MAPIE](https://github.com/scikit-learn-contrib/MAPIE/pull/1078), [MNE-Python](https://github.com/mne-tools/mne-python/pull/14681), [parquet-java](https://github.com/apache/parquet-java/pull/4031), [hls4ml](https://github.com/fastmachinelearning/hls4ml/pull/1663) and [2 more](#-open-source)<!-- merged:end -->.
 
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 49 pull requests, 11 merged, 29 open, 18 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 49 pull requests, 12 merged, 28 open, 18 projects." /></a>
 
 | Project | What I changed |
 | --- | --- |
+| **MAPIE**<br><sub>1&nbsp;merged · 1&nbsp;open<br>27&nbsp;Dec&nbsp;2026</sub> | Fix the latest Python canary build of sparsediffpy [#1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078) |
 | **MNE-Python**<br><sub>1&nbsp;merged<br>22&nbsp;Dec&nbsp;2026</sub> | Made the docs check catch mistyped directives anywhere in a file, not only at the start. [#14681](https://github.com/mne-tools/mne-python/pull/14681) |
 | **aeon**<br><sub>6&nbsp;merged · 6&nbsp;open<br>21&nbsp;Dec&nbsp;2026</sub> | Kept matching patterns from different channels instead of dropping them as duplicates. [#4171](https://github.com/aeon-toolkit/aeon/pull/4171)<br>Stopped large values from becoming `nan` when a scaled logit transform is reversed. [#4169](https://github.com/aeon-toolkit/aeon/pull/4169)<br>Made the SFA transform give the same output with and without Numba. [#4160](https://github.com/aeon-toolkit/aeon/pull/4160)<br>Removed rounding noise that made two classifiers irreproducible, and turned their result checks back on. [#4157](https://github.com/aeon-toolkit/aeon/pull/4157)<br>[2 more merged](https://github.com/aeon-toolkit/aeon/pulls?q=is%3Apr+is%3Amerged+author%3ARahulAdyaa) |
 | **parquet-java**<br><sub>1&nbsp;merged<br>16&nbsp;Dec&nbsp;2026</sub> | Added tests that run `geospatial-stats` through the Parquet command line. [#4031](https://github.com/apache/parquet-java/pull/4031) |
@@ -200,22 +201,22 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[![28 Dec 2025 – 27 Dec 2026. Contributions 484, Active days 74, Current streak 20 days, Longest streak 20 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
+[![28 Dec 2025 – 27 Dec 2026. Contributions 600, Active days 75, Current streak 21 days, Longest streak 21 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>27 Dec</sub> &nbsp; Merged [MAPIE #1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078)
 - <sub>26 Dec</sub> &nbsp; Closed [mlpack #4309](https://github.com/mlpack/mlpack/pull/4309)
 - <sub>26 Dec</sub> &nbsp; Closed [mlpack #4311](https://github.com/mlpack/mlpack/pull/4311)
 - <sub>26 Dec</sub> &nbsp; Closed [mlpack #4310](https://github.com/mlpack/mlpack/pull/4310)
 - <sub>26 Dec</sub> &nbsp; Reviewed [PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338#pullrequestreview-6514073300)
-- <sub>25 Dec</sub> &nbsp; Opened [spannercg #70](https://github.com/cloudspannerecosystem/spannercg/pull/70)
 
-[49 pull requests across 18 projects](activity/README.md) · [11 merged](activity/README.md#merged) · [29 open](activity/README.md#open) · [9 closed](activity/README.md#closed-without-merging)
+[49 pull requests across 18 projects](activity/README.md) · [12 merged](activity/README.md#merged) · [28 open](activity/README.md#open) · [9 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 185 events](activity/2026-12.md)
+[December 2026 activity · 186 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
