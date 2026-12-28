@@ -208,15 +208,15 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>28 Dec</sub> &nbsp; Pushed to [arrive-app ae505ae](https://github.com/RahulAdyaa/arrive-app/compare/d54c6d40d5c16a39eeb557008ca57ee9e6bbe1d7...ae505ae1b30d6bc339aeb37c1bc60347e32ebe74)
 - <sub>27 Dec</sub> &nbsp; Merged [MAPIE #1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078)
 - <sub>26 Dec</sub> &nbsp; Closed [mlpack #4309](https://github.com/mlpack/mlpack/pull/4309)
 - <sub>26 Dec</sub> &nbsp; Closed [mlpack #4311](https://github.com/mlpack/mlpack/pull/4311)
 - <sub>26 Dec</sub> &nbsp; Closed [mlpack #4310](https://github.com/mlpack/mlpack/pull/4310)
-- <sub>26 Dec</sub> &nbsp; Reviewed [PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338#pullrequestreview-6514073300)
 
 [49 pull requests across 18 projects](activity/README.md) · [12 merged](activity/README.md#merged) · [28 open](activity/README.md#open) · [9 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 187 events](activity/2026-12.md)
+[December 2026 activity · 188 events](activity/2026-12.md)
 <!-- activity:end -->
 
 </details>
