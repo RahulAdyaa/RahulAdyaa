@@ -77,7 +77,7 @@ class HighlightTests(TestCase):
             contributes_to(two),
             "[a](https://github.com/org/a/pull/3) and [QuTiP](https://github.com/qutip/qutip/pull/1)",
         )
-        text = contributes_to([row(n, repo=f"org/lib{n}") for n in range(1, 10)])
+        text = contributes_to([row(n, repo=f"org/lib{n}") for n in range(1, 12)])
         self.assertTrue(text.endswith("[lib5](https://github.com/org/lib5/pull/5) and [4 more](#-open-source)"))
 
     def test_note_replaces_title_and_test_link_is_optional(self):

@@ -5,7 +5,7 @@ from collections import Counter, defaultdict
 USER = "RahulAdyaa"
 ROWS = 8  # Full table rows. Older projects move to the line below the table.
 CHANGES = 4  # Pull requests spelled out in each row.
-NAMED = 6  # Projects named in the introduction.
+NAMED = 8  # Projects named in the introduction.
 
 # Display names. A project missing here uses its repository name.
 NAMES = {
@@ -18,6 +18,10 @@ NAMES = {
 # one. A change without a note shows its pull request title. Counts, statuses and
 # ordering always come from GitHub.
 NOTES = {
+    "scikit-learn-contrib/MAPIE/pull/1078": (
+        "Got the automated tests running again on the newest Python release.",
+        None,
+    ),
     "mne-tools/mne-python/pull/14681": (
         "Made the docs check catch mistyped directives anywhere in a file, not only at the start.",
         None,

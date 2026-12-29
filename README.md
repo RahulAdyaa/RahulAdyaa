@@ -22,7 +22,7 @@ I’m **Rahul Adya**, a 2026 graduate of **Thapar Institute of Engineering and T
 
 I can usually remember what a document says long after I’ve forgotten its filename. That’s why I built [HomeAtlas](https://github.com/RahulAdyaa/HomeAtlas). I also train models to recognise sentiment in Punjabi news.
 
-At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-application). I contribute to <!-- merged:start -->[aeon](https://github.com/aeon-toolkit/aeon/pull/4171), [MAPIE](https://github.com/scikit-learn-contrib/MAPIE/pull/1078), [MNE-Python](https://github.com/mne-tools/mne-python/pull/14681), [parquet-java](https://github.com/apache/parquet-java/pull/4031), [hls4ml](https://github.com/fastmachinelearning/hls4ml/pull/1663) and [2 more](#-open-source)<!-- merged:end -->.
+At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-application). I contribute to <!-- merged:start -->[aeon](https://github.com/aeon-toolkit/aeon/pull/4171), [MAPIE](https://github.com/scikit-learn-contrib/MAPIE/pull/1078), [MNE-Python](https://github.com/mne-tools/mne-python/pull/14681), [parquet-java](https://github.com/apache/parquet-java/pull/4031), [hls4ml](https://github.com/fastmachinelearning/hls4ml/pull/1663), [Prometheus Operator](https://github.com/prometheus-operator/prometheus-operator/pull/9081) and [QuTiP](https://github.com/qutip/qutip/pull/3138)<!-- merged:end -->.
 
 ## 🌍 Open source
 
@@ -31,7 +31,7 @@ At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-
 
 | Project | What I changed |
 | --- | --- |
-| **MAPIE**<br><sub>1&nbsp;merged · 1&nbsp;open<br>27&nbsp;Dec&nbsp;2026</sub> | Fix the latest Python canary build of sparsediffpy [#1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078) |
+| **MAPIE**<br><sub>1&nbsp;merged · 1&nbsp;open<br>27&nbsp;Dec&nbsp;2026</sub> | Got the automated tests running again on the newest Python release. [#1078](https://github.com/scikit-learn-contrib/MAPIE/pull/1078) |
 | **MNE-Python**<br><sub>1&nbsp;merged<br>22&nbsp;Dec&nbsp;2026</sub> | Made the docs check catch mistyped directives anywhere in a file, not only at the start. [#14681](https://github.com/mne-tools/mne-python/pull/14681) |
 | **aeon**<br><sub>6&nbsp;merged · 6&nbsp;open<br>21&nbsp;Dec&nbsp;2026</sub> | Kept matching patterns from different channels instead of dropping them as duplicates. [#4171](https://github.com/aeon-toolkit/aeon/pull/4171)<br>Stopped large values from becoming `nan` when a scaled logit transform is reversed. [#4169](https://github.com/aeon-toolkit/aeon/pull/4169)<br>Made the SFA transform give the same output with and without Numba. [#4160](https://github.com/aeon-toolkit/aeon/pull/4160)<br>Removed rounding noise that made two classifiers irreproducible, and turned their result checks back on. [#4157](https://github.com/aeon-toolkit/aeon/pull/4157)<br>[2 more merged](https://github.com/aeon-toolkit/aeon/pulls?q=is%3Apr+is%3Amerged+author%3ARahulAdyaa) |
 | **parquet-java**<br><sub>1&nbsp;merged<br>16&nbsp;Dec&nbsp;2026</sub> | Added tests that run `geospatial-stats` through the Parquet command line. [#4031](https://github.com/apache/parquet-java/pull/4031) |
