@@ -2,7 +2,7 @@
 
 [Profile](../README.md)
 
-[December 2026](2026-12.md) · [November 2026](2026-11.md) · [July 2025](2025-07.md) · [June 2024](2024-06.md)
+[January 2027](2027-01.md) · [December 2026](2026-12.md) · [November 2026](2026-11.md) · [July 2025](2025-07.md) · [June 2024](2024-06.md)
 
 ![Daily public events over the two weeks ending on my last active day](fortnight.svg)
 
@@ -27,6 +27,7 @@ These logs collect [public GitHub events](https://docs.github.com/en/rest/activi
 
 ### Open
 
+- [anish-grover/focused-hearing #3](https://github.com/anish-grover/focused-hearing/pull/3) — Package the built-in follower checkpoint and fix Windows text decoding
 - [cloudspannerecosystem/spannercg #70](https://github.com/cloudspannerecosystem/spannercg/pull/70) — warn when install --yes leaves spannercg off PATH (#41)
 - [pybamm-team/PyBaMM #6339](https://github.com/pybamm-team/PyBaMM/pull/6339) — raise a clear error plotting summary variables of a non-experiment solution
 - [pybamm-team/PyBaMM #6338](https://github.com/pybamm-team/PyBaMM/pull/6338) — raise a clear error for QuickPlot with no output variables

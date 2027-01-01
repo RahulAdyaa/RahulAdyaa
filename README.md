@@ -27,7 +27,7 @@ At Thapar, I co-invented a [smart mirror that syncs with a smartwatch](#-patent-
 ## 🌍 Open source
 
 <!-- upstream:start -->
-<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 49 pull requests, 12 merged, 28 open, 18 projects." /></a>
+<a href="activity/README.md"><img src="activity/upstream.svg" width="100%" alt="My pull requests to other projects. 50 pull requests, 12 merged, 29 open, 19 projects." /></a>
 
 | Project | What I changed |
 | --- | --- |
@@ -201,22 +201,22 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 ## 📈 GitHub activity
 
 <!-- calendar:start -->
-[![28 Dec 2025 – 1 Jan 2027. Contributions 660, Active days 79, Current streak 25 days, Longest streak 25 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
+[![28 Dec 2025 – 1 Jan 2027. Contributions 661, Active days 80, Current streak 26 days, Longest streak 26 days.](activity/contributions.svg)](https://github.com/RahulAdyaa?tab=overview)
 <!-- calendar:end -->
 
 <details>
 <summary><b>Recent activity and monthly logs</b></summary>
 
 <!-- activity:start -->
+- <sub>1 Jan</sub> &nbsp; Opened [focused-hearing #3](https://github.com/anish-grover/focused-hearing/pull/3)
 - <sub>30 Dec</sub> &nbsp; Pushed to [arrive-app a33c4bf](https://github.com/RahulAdyaa/arrive-app/compare/42712b3c6e11a3436e652ad90b23f64c3ee6b115...a33c4bff0f05f4b8d1a8ce0e0e7d5893c86c7895)
 - <sub>30 Dec</sub> &nbsp; Pushed to [arrive-app 42712b3](https://github.com/RahulAdyaa/arrive-app/compare/f87900b45fc0d13a06a71ee8320881bf5b97138e...42712b3c6e11a3436e652ad90b23f64c3ee6b115)
 - <sub>30 Dec</sub> &nbsp; Pushed to [arrive-app f87900b](https://github.com/RahulAdyaa/arrive-app/compare/e9c7ab181d08985ad750daf6f17214b4b816ba63...f87900b45fc0d13a06a71ee8320881bf5b97138e)
 - <sub>29 Dec</sub> &nbsp; Pushed to [arrive-app 3970202](https://github.com/RahulAdyaa/arrive-app/compare/1bdce5845a0c9c56ba96a50a606670ef4b26bbe6...397020262f4a109c2579ee4f8f5e68fe3dd2bbe8)
-- <sub>29 Dec</sub> &nbsp; Pushed to [arrive-app 1bdce58](https://github.com/RahulAdyaa/arrive-app/compare/2c53ded0070b6a9bb6bcf898b0a75e39fe23660e...1bdce5845a0c9c56ba96a50a606670ef4b26bbe6)
 
-[49 pull requests across 18 projects](activity/README.md) · [12 merged](activity/README.md#merged) · [28 open](activity/README.md#open) · [9 closed](activity/README.md#closed-without-merging)
+[50 pull requests across 19 projects](activity/README.md) · [12 merged](activity/README.md#merged) · [29 open](activity/README.md#open) · [9 closed](activity/README.md#closed-without-merging)
 
-[December 2026 activity · 201 events](activity/2026-12.md)
+[January 2027 activity · 1 event](activity/2027-01.md)
 <!-- activity:end -->
 
 </details>
