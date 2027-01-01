@@ -216,7 +216,7 @@ I’m a **co-inventor** of a health monitoring system developed at **Thapar Inst
 
 [50 pull requests across 19 projects](activity/README.md) · [12 merged](activity/README.md#merged) · [29 open](activity/README.md#open) · [9 closed](activity/README.md#closed-without-merging)
 
-[January 2027 activity · 1 event](activity/2027-01.md)
+[January 2027 activity · 2 events](activity/2027-01.md)
 <!-- activity:end -->
 
 </details>
